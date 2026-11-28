@@ -44,15 +44,29 @@ jobs:
       - name: Install dependencies
         run: npm ci --prefer-offline --no-audit
 
-      - name: Run setup (installs Chrome & ffmpeg)
-        run: node setup.mjs
-        env:
-          DEBUG: 'puppeteer:*'
-
-      - name: Test Chrome launch
+      - name: Install Chrome (CI mode)
         run: |
           xvfb-run -a npx puppeteer browsers install chrome@stable
-          xvfb-run -a node -e "const puppeteer = require('puppeteer'); (async () => { const b = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-gpu'] }); await b.close(); console.log('Chrome launched successfully'); })()"
+
+      - name: Verify Chrome launches (CI mode)
+        run: |
+          xvfb-run -a node -e "
+            const puppeteer = require('puppeteer');
+            (async () => {
+              const b = await puppeteer.launch({
+                headless: true,
+                args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--single-process']
+              });
+              const page = await b.newPage();
+              await page.goto('about:blank');
+              await b.close();
+              console.log('Chrome verified OK');
+            })();
+          "
+
+      - name: Verify ffmpeg
+        run: |
+          node -e "const {ffmpegPath} = await import('./lib/ffmpeg.mjs'); console.log('ffmpeg:', await ffmpegPath())"
 
       - name: Render video (draft)
         if: github.event.inputs.mode == 'draft'
@@ -60,6 +74,7 @@ jobs:
           xvfb-run -a node render.mjs video --draft --res ${{ github.event.inputs.resolution }} 2>&1
         env:
           FK_READY_TIMEOUT: 300000
+          FK_GL: software
 
       - name: Render video (full)
         if: github.event.inputs.mode == 'full'
@@ -67,6 +82,7 @@ jobs:
           xvfb-run -a node render.mjs video --res ${{ github.event.inputs.resolution }} 2>&1
         env:
           FK_READY_TIMEOUT: 600000
+          FK_GL: software
 
       - name: Upload video artifact
         uses: actions/upload-artifact@v4
