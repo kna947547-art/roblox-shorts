@@ -1,615 +1,1400 @@
 {
  "provider": "free",
- "voice": "en-US-GuyNeural",
- "duration": 26.558,
+ "voice": "en-US-AnaNeural",
+ "duration": 62.148,
  "lines": [
   {
    "index": 0,
-   "text": "My mom shrinks things when she's mad.",
+   "text": "In this town, every secret you whisper turns into a MOUSE.",
    "start": 0,
-   "end": 1.09,
+   "end": 2.103,
    "words": [
     {
-     "word": "My",
+     "word": "In",
      "start": 0.04,
-     "end": 0.115
+     "end": 0.14
     },
     {
-     "word": "mom",
-     "start": 0.128,
+     "word": "this",
+     "start": 0.146,
      "end": 0.259
     },
     {
-     "word": "shrinks",
-     "start": 0.271,
-     "end": 0.446
+     "word": "town,",
+     "start": 0.265,
+     "end": 0.459
     },
     {
-     "word": "things",
-     "start": 0.459,
-     "end": 0.596
+     "word": "every",
+     "start": 0.578,
+     "end": 0.74
     },
     {
-     "word": "when",
-     "start": 0.602,
-     "end": 0.671
-    },
-    {
-     "word": "she's",
-     "start": 0.684,
-     "end": 0.79
-    },
-    {
-     "word": "mad.",
-     "start": 0.803,
+     "word": "secret",
+     "start": 0.746,
      "end": 0.99
+    },
+    {
+     "word": "you",
+     "start": 0.996,
+     "end": 1.078
+    },
+    {
+     "word": "whisper",
+     "start": 1.084,
+     "end": 1.315
+    },
+    {
+     "word": "turns",
+     "start": 1.321,
+     "end": 1.528
+    },
+    {
+     "word": "into",
+     "start": 1.534,
+     "end": 1.703
+    },
+    {
+     "word": "a",
+     "start": 1.709,
+     "end": 1.74
+    },
+    {
+     "word": "MOUSE.",
+     "start": 1.746,
+     "end": 2.003
     }
    ]
   },
   {
    "index": 1,
-   "text": "She knocked her coffee. The mug became a thimble.",
-   "start": 1.17,
-   "end": 3.041,
+   "text": "A small secret makes a field mouse. A real one makes a capybara.",
+   "start": 2.183,
+   "end": 4.936,
    "words": [
     {
-     "word": "She",
-     "start": 1.21,
-     "end": 1.323
+     "word": "A",
+     "start": 2.223,
+     "end": 2.279
     },
     {
-     "word": "knocked",
-     "start": 1.335,
-     "end": 1.466
+     "word": "small",
+     "start": 2.285,
+     "end": 2.498
     },
     {
-     "word": "her",
-     "start": 1.479,
-     "end": 1.548
+     "word": "secret",
+     "start": 2.504,
+     "end": 2.754
     },
     {
-     "word": "coffee.",
-     "start": 1.56,
-     "end": 1.81
-    },
-    {
-     "word": "The",
-     "start": 2.216,
-     "end": 2.298
-    },
-    {
-     "word": "mug",
-     "start": 2.304,
-     "end": 2.441
-    },
-    {
-     "word": "became",
-     "start": 2.448,
-     "end": 2.616
+     "word": "makes",
+     "start": 2.76,
+     "end": 2.91
     },
     {
      "word": "a",
-     "start": 2.629,
-     "end": 2.66
+     "start": 2.917,
+     "end": 2.954
     },
     {
-     "word": "thimble.",
-     "start": 2.673,
-     "end": 2.941
+     "word": "field",
+     "start": 2.96,
+     "end": 3.154
+    },
+    {
+     "word": "mouse.",
+     "start": 3.16,
+     "end": 3.41
+    },
+    {
+     "word": "A",
+     "start": 3.817,
+     "end": 3.873
+    },
+    {
+     "word": "real",
+     "start": 3.879,
+     "end": 4.079
+    },
+    {
+     "word": "one",
+     "start": 4.085,
+     "end": 4.229
+    },
+    {
+     "word": "makes",
+     "start": 4.235,
+     "end": 4.373
+    },
+    {
+     "word": "a",
+     "start": 4.379,
+     "end": 4.417
+    },
+    {
+     "word": "capybara.",
+     "start": 4.423,
+     "end": 4.835
     }
    ]
   },
   {
    "index": 2,
-   "text": "Dad left his socks out. His truck fit in a shoebox.",
-   "start": 3.121,
-   "end": 5.217,
+   "text": "Last week, Mrs. Chen whispered her Wi-Fi password. Six mice nested in her router.",
+   "start": 5.016,
+   "end": 8.537,
    "words": [
     {
-     "word": "Dad",
-     "start": 3.161,
-     "end": 3.323
+     "word": "Last",
+     "start": 5.056,
+     "end": 5.268
     },
     {
-     "word": "left",
-     "start": 3.336,
-     "end": 3.442
+     "word": "week,",
+     "start": 5.275,
+     "end": 5.431
     },
     {
-     "word": "his",
-     "start": 3.455,
-     "end": 3.523
+     "word": "Mrs.",
+     "start": 5.568,
+     "end": 5.793
     },
     {
-     "word": "socks",
-     "start": 3.536,
-     "end": 3.705
+     "word": "Chen",
+     "start": 5.8,
+     "end": 5.943
     },
     {
-     "word": "out.",
-     "start": 3.711,
-     "end": 3.88
+     "word": "whispered",
+     "start": 5.95,
+     "end": 6.187
     },
     {
-     "word": "His",
-     "start": 4.286,
-     "end": 4.398
+     "word": "her",
+     "start": 6.193,
+     "end": 6.3
     },
     {
-     "word": "truck",
-     "start": 4.405,
-     "end": 4.548
+     "word": "Wi-Fi",
+     "start": 6.306,
+     "end": 6.562
     },
     {
-     "word": "fit",
-     "start": 4.561,
-     "end": 4.661
+     "word": "password.",
+     "start": 6.568,
+     "end": 6.912
+    },
+    {
+     "word": "Six",
+     "start": 7.318,
+     "end": 7.531
+    },
+    {
+     "word": "mice",
+     "start": 7.537,
+     "end": 7.706
+    },
+    {
+     "word": "nested",
+     "start": 7.712,
+     "end": 7.962
     },
     {
      "word": "in",
-     "start": 4.673,
-     "end": 4.73
+     "start": 7.968,
+     "end": 8.062
     },
     {
-     "word": "a",
-     "start": 4.742,
-     "end": 4.761
+     "word": "her",
+     "start": 8.068,
+     "end": 8.181
     },
     {
-     "word": "shoebox.",
-     "start": 4.773,
-     "end": 5.117
+     "word": "router.",
+     "start": 8.187,
+     "end": 8.437
     }
    ]
   },
   {
    "index": 3,
-   "text": "The neighbor's yapping dog barked. Mom glanced. Poof — hamster.",
-   "start": 5.297,
-   "end": 8.125,
+   "text": "So nobody whispers. The librarian wears a megaphone. The mayor texts his own wife.",
+   "start": 8.617,
+   "end": 12.463,
    "words": [
     {
+     "word": "So",
+     "start": 8.657,
+     "end": 8.807
+    },
+    {
+     "word": "nobody",
+     "start": 8.813,
+     "end": 9.076
+    },
+    {
+     "word": "whispers.",
+     "start": 9.082,
+     "end": 9.451
+    },
+    {
      "word": "The",
-     "start": 5.337,
-     "end": 5.406
+     "start": 9.857,
+     "end": 9.938
     },
     {
-     "word": "neighbor's",
-     "start": 5.412,
-     "end": 5.606
+     "word": "librarian",
+     "start": 9.944,
+     "end": 10.338
     },
     {
-     "word": "yapping",
-     "start": 5.618,
-     "end": 5.8
+     "word": "wears",
+     "start": 10.344,
+     "end": 10.507
     },
     {
-     "word": "dog",
-     "start": 5.806,
-     "end": 5.943
+     "word": "a",
+     "start": 10.513,
+     "end": 10.538
     },
     {
-     "word": "barked.",
-     "start": 5.956,
-     "end": 6.168
+     "word": "megaphone.",
+     "start": 10.544,
+     "end": 10.901
     },
     {
-     "word": "Mom",
-     "start": 6.587,
-     "end": 6.756
+     "word": "The",
+     "start": 11.332,
+     "end": 11.413
     },
     {
-     "word": "glanced.",
-     "start": 6.768,
-     "end": 7.062
+     "word": "mayor",
+     "start": 11.419,
+     "end": 11.619
     },
     {
-     "word": "Poof —",
-     "start": 7.5,
-     "end": 7.656
+     "word": "texts",
+     "start": 11.626,
+     "end": 11.882
     },
     {
-     "word": "hamster.",
-     "start": 7.706,
-     "end": 8.025
+     "word": "his",
+     "start": 11.888,
+     "end": 11.994
+    },
+    {
+     "word": "own",
+     "start": 12.001,
+     "end": 12.126
+    },
+    {
+     "word": "wife.",
+     "start": 12.132,
+     "end": 12.363
     }
    ]
   },
   {
    "index": 4,
-   "text": "I said, \"Mom, that's a Chihuahua.\" She said, \"Was.\"",
-   "start": 8.205,
-   "end": 10.458,
+   "text": "And me? I'm the quietest kid in town. I have not whispered in 2 years.",
+   "start": 12.543,
+   "end": 15.74,
    "words": [
     {
+     "word": "And",
+     "start": 12.593,
+     "end": 12.773
+    },
+    {
+     "word": "me?",
+     "start": 12.773,
+     "end": 12.953
+    },
+    {
+     "word": "I'm",
+     "start": 12.953,
+     "end": 13.133
+    },
+    {
+     "word": "the",
+     "start": 13.133,
+     "end": 13.313
+    },
+    {
+     "word": "quietest",
+     "start": 13.313,
+     "end": 13.673
+    },
+    {
+     "word": "kid",
+     "start": 13.673,
+     "end": 13.854
+    },
+    {
+     "word": "in",
+     "start": 13.854,
+     "end": 13.998
+    },
+    {
+     "word": "town.",
+     "start": 13.998,
+     "end": 14.25
+    },
+    {
      "word": "I",
-     "start": 8.245,
-     "end": 8.339
+     "start": 14.25,
+     "end": 14.358
     },
     {
-     "word": "said,",
-     "start": 8.351,
-     "end": 8.52
+     "word": "have",
+     "start": 14.358,
+     "end": 14.574
     },
     {
-     "word": "\"Mom,",
-     "start": 8.62,
-     "end": 8.808
+     "word": "not",
+     "start": 14.574,
+     "end": 14.754
     },
     {
-     "word": "that's",
-     "start": 8.901,
-     "end": 9.001
+     "word": "whispered",
+     "start": 14.754,
+     "end": 15.15
     },
     {
-     "word": "a",
-     "start": 9.008,
-     "end": 9.039
+     "word": "in",
+     "start": 15.15,
+     "end": 15.294
     },
     {
-     "word": "Chihuahua.\"",
-     "start": 9.051,
-     "end": 9.333
+     "word": "2",
+     "start": 15.294,
+     "end": 15.402
     },
     {
-     "word": "She",
-     "start": 9.751,
-     "end": 9.864
-    },
-    {
-     "word": "said,",
-     "start": 9.876,
-     "end": 10.064
-    },
-    {
-     "word": "\"Was.\"",
-     "start": 10.17,
-     "end": 10.358
+     "word": "years.",
+     "start": 15.402,
+     "end": 15.69
     }
    ]
   },
   {
    "index": 5,
-   "text": "Bully stole my lunch. Mom frowned. His backpack shrank to a thimble.",
-   "start": 10.538,
-   "end": 13.603,
+   "text": "My little brother Leo tells secrets to his toy dinosaur. \"I'm scared of the dark.\" \"I miss Dad.\"",
+   "start": 15.82,
+   "end": 19.866,
    "words": [
     {
-     "word": "Bully",
-     "start": 10.578,
-     "end": 10.753
+     "word": "My",
+     "start": 15.86,
+     "end": 15.96
     },
     {
-     "word": "stole",
-     "start": 10.766,
-     "end": 10.909
+     "word": "little",
+     "start": 15.967,
+     "end": 16.129
     },
     {
-     "word": "my",
-     "start": 10.916,
-     "end": 10.978
+     "word": "brother",
+     "start": 16.135,
+     "end": 16.329
     },
     {
-     "word": "lunch.",
-     "start": 10.991,
-     "end": 11.222
+     "word": "Leo",
+     "start": 16.335,
+     "end": 16.51
     },
     {
-     "word": "Mom",
-     "start": 11.628,
-     "end": 11.803
+     "word": "tells",
+     "start": 16.517,
+     "end": 16.71
     },
     {
-     "word": "frowned.",
-     "start": 11.809,
-     "end": 12.091
-    },
-    {
-     "word": "His",
-     "start": 12.528,
-     "end": 12.653
-    },
-    {
-     "word": "backpack",
-     "start": 12.666,
-     "end": 12.947
-    },
-    {
-     "word": "shrank",
-     "start": 12.959,
-     "end": 13.134
+     "word": "secrets",
+     "start": 16.717,
+     "end": 17.023
     },
     {
      "word": "to",
-     "start": 13.147,
-     "end": 13.209
+     "start": 17.029,
+     "end": 17.104
     },
     {
-     "word": "a",
-     "start": 13.216,
-     "end": 13.253
+     "word": "his",
+     "start": 17.11,
+     "end": 17.21
     },
     {
-     "word": "thimble.",
-     "start": 13.259,
-     "end": 13.503
+     "word": "toy",
+     "start": 17.217,
+     "end": 17.36
+    },
+    {
+     "word": "dinosaur.",
+     "start": 17.367,
+     "end": 17.742
+    },
+    {
+     "word": "\"I'm",
+     "start": 18.16,
+     "end": 18.279
+    },
+    {
+     "word": "scared",
+     "start": 18.285,
+     "end": 18.498
+    },
+    {
+     "word": "of",
+     "start": 18.504,
+     "end": 18.56
+    },
+    {
+     "word": "the",
+     "start": 18.567,
+     "end": 18.629
+    },
+    {
+     "word": "dark.\"",
+     "start": 18.635,
+     "end": 18.879
+    },
+    {
+     "word": "\"I",
+     "start": 19.298,
+     "end": 19.373
+    },
+    {
+     "word": "miss",
+     "start": 19.379,
+     "end": 19.554
+    },
+    {
+     "word": "Dad.\"",
+     "start": 19.56,
+     "end": 19.767
     }
    ]
   },
   {
    "index": 6,
-   "text": "He screamed, \"My Switch!\" I said, \"Bro, carry a purse next time.\"",
-   "start": 13.683,
-   "end": 16.204,
+   "text": "He says \"I'm not scared\" at bedtime. But his pillow has 12 mice under it.",
+   "start": 19.946,
+   "end": 23.205,
    "words": [
     {
      "word": "He",
-     "start": 13.723,
-     "end": 13.811
+     "start": 19.986,
+     "end": 20.099
     },
     {
-     "word": "screamed,",
-     "start": 13.823,
-     "end": 14.073
+     "word": "says",
+     "start": 20.105,
+     "end": 20.324
     },
     {
-     "word": "\"My",
-     "start": 14.161,
-     "end": 14.248
+     "word": "\"I'm",
+     "start": 20.399,
+     "end": 20.493
     },
     {
-     "word": "Switch!\"",
-     "start": 14.261,
-     "end": 14.504
+     "word": "not",
+     "start": 20.499,
+     "end": 20.624
     },
     {
-     "word": "I",
-     "start": 14.923,
-     "end": 15.004
+     "word": "scared\"",
+     "start": 20.63,
+     "end": 20.893
     },
     {
-     "word": "said,",
-     "start": 15.017,
-     "end": 15.179
+     "word": "at",
+     "start": 20.968,
+     "end": 21.08
     },
     {
-     "word": "\"Bro,",
-     "start": 15.298,
-     "end": 15.423
+     "word": "bedtime.",
+     "start": 21.086,
+     "end": 21.436
     },
     {
-     "word": "carry",
-     "start": 15.498,
-     "end": 15.648
+     "word": "But",
+     "start": 21.843,
+     "end": 21.936
     },
     {
-     "word": "a",
-     "start": 15.661,
-     "end": 15.692
+     "word": "his",
+     "start": 21.943,
+     "end": 22.043
     },
     {
-     "word": "purse",
-     "start": 15.698,
-     "end": 15.836
+     "word": "pillow",
+     "start": 22.049,
+     "end": 22.261
     },
     {
-     "word": "next",
-     "start": 15.842,
-     "end": 15.954
+     "word": "has",
+     "start": 22.268,
+     "end": 22.418
     },
     {
-     "word": "time.\"",
-     "start": 15.961,
-     "end": 16.104
+     "word": "12",
+     "start": 22.424,
+     "end": 22.63
+    },
+    {
+     "word": "mice",
+     "start": 22.636,
+     "end": 22.811
+    },
+    {
+     "word": "under",
+     "start": 22.818,
+     "end": 22.986
+    },
+    {
+     "word": "it.",
+     "start": 22.993,
+     "end": 23.105
     }
    ]
   },
   {
    "index": 7,
-   "text": "Teacher called: \"Your mom shrank the principal's car.\" I said, \"Sir, it's a Matchbox now. Pocket it.\"",
-   "start": 16.284,
-   "end": 20.237,
+   "text": "Then, Tuesday, Leo chased a soccer ball into a storm drain. 12 feet down.",
+   "start": 23.285,
+   "end": 26.501,
    "words": [
     {
-     "word": "Teacher",
-     "start": 16.324,
-     "end": 16.499
+     "word": "Then,",
+     "start": 23.335,
+     "end": 23.583
     },
     {
-     "word": "called:",
-     "start": 16.512,
-     "end": 16.662
+     "word": "Tuesday,",
+     "start": 23.583,
+     "end": 23.937
     },
     {
-     "word": "\"Your",
-     "start": 16.774,
-     "end": 16.849
+     "word": "Leo",
+     "start": 23.937,
+     "end": 24.114
     },
     {
-     "word": "mom",
-     "start": 16.862,
-     "end": 16.993
-    },
-    {
-     "word": "shrank",
-     "start": 17.005,
-     "end": 17.155
-    },
-    {
-     "word": "the",
-     "start": 17.168,
-     "end": 17.224
-    },
-    {
-     "word": "principal's",
-     "start": 17.237,
-     "end": 17.53
-    },
-    {
-     "word": "car.\"",
-     "start": 17.543,
-     "end": 17.749
-    },
-    {
-     "word": "I",
-     "start": 18.168,
-     "end": 18.255
-    },
-    {
-     "word": "said,",
-     "start": 18.268,
-     "end": 18.424
-    },
-    {
-     "word": "\"Sir,",
-     "start": 18.518,
-     "end": 18.68
-    },
-    {
-     "word": "it's",
-     "start": 18.762,
-     "end": 18.824
+     "word": "chased",
+     "start": 24.114,
+     "end": 24.398
     },
     {
      "word": "a",
-     "start": 18.837,
-     "end": 18.868
+     "start": 24.398,
+     "end": 24.504
     },
     {
-     "word": "Matchbox",
-     "start": 18.88,
-     "end": 19.155
+     "word": "soccer",
+     "start": 24.504,
+     "end": 24.787
     },
     {
-     "word": "now.",
-     "start": 19.162,
-     "end": 19.33
+     "word": "ball",
+     "start": 24.787,
+     "end": 25
     },
     {
-     "word": "Pocket",
-     "start": 19.774,
-     "end": 19.987
+     "word": "into",
+     "start": 25,
+     "end": 25.212
     },
     {
-     "word": "it.\"",
-     "start": 19.999,
-     "end": 20.137
+     "word": "a",
+     "start": 25.212,
+     "end": 25.318
+    },
+    {
+     "word": "storm",
+     "start": 25.318,
+     "end": 25.566
+    },
+    {
+     "word": "drain.",
+     "start": 25.566,
+     "end": 25.849
+    },
+    {
+     "word": "12",
+     "start": 25.849,
+     "end": 25.991
+    },
+    {
+     "word": "feet",
+     "start": 25.991,
+     "end": 26.204
+    },
+    {
+     "word": "down.",
+     "start": 26.204,
+     "end": 26.451
     }
    ]
   },
   {
    "index": 8,
-   "text": "Dad yelled, \"Honey, the mortgage!\" Mom sighed. The house shrank.",
-   "start": 20.317,
-   "end": 23.182,
+   "text": "Fire department said 6 minutes for the jaws. Leo doesn't have 6 minutes.",
+   "start": 26.581,
+   "end": 29.752,
    "words": [
     {
-     "word": "Dad",
-     "start": 20.357,
-     "end": 20.507
+     "word": "Fire",
+     "start": 26.621,
+     "end": 26.834
     },
     {
-     "word": "yelled,",
-     "start": 20.52,
-     "end": 20.688
+     "word": "department",
+     "start": 26.84,
+     "end": 27.146
     },
     {
-     "word": "\"Honey,",
-     "start": 20.77,
-     "end": 20.913
+     "word": "said",
+     "start": 27.153,
+     "end": 27.309
+    },
+    {
+     "word": "6",
+     "start": 27.315,
+     "end": 27.503
+    },
+    {
+     "word": "minutes",
+     "start": 27.509,
+     "end": 27.753
+    },
+    {
+     "word": "for",
+     "start": 27.759,
+     "end": 27.853
     },
     {
      "word": "the",
-     "start": 21.013,
-     "end": 21.063
+     "start": 27.859,
+     "end": 27.915
     },
     {
-     "word": "mortgage!\"",
-     "start": 21.07,
-     "end": 21.326
+     "word": "jaws.",
+     "start": 27.921,
+     "end": 28.19
     },
     {
-     "word": "Mom",
-     "start": 21.738,
-     "end": 21.913
+     "word": "Leo",
+     "start": 28.59,
+     "end": 28.796
     },
     {
-     "word": "sighed.",
-     "start": 21.926,
-     "end": 22.176
+     "word": "doesn't",
+     "start": 28.803,
+     "end": 28.99
     },
     {
-     "word": "The",
-     "start": 22.607,
-     "end": 22.682
+     "word": "have",
+     "start": 28.996,
+     "end": 29.14
     },
     {
-     "word": "house",
-     "start": 22.688,
-     "end": 22.813
+     "word": "6",
+     "start": 29.146,
+     "end": 29.34
     },
     {
-     "word": "shrank.",
-     "start": 22.82,
-     "end": 23.082
+     "word": "minutes.",
+     "start": 29.346,
+     "end": 29.653
     }
    ]
   },
   {
    "index": 9,
-   "text": "We live in a dollhouse now. She smiled. \"Cozy, right?\"",
-   "start": 23.262,
-   "end": 25.958,
+   "text": "Then I got an idea. A big enough secret could make a living rope.",
+   "start": 29.832,
+   "end": 32.378,
    "words": [
     {
-     "word": "We",
-     "start": 23.302,
-     "end": 23.396
+     "word": "Then",
+     "start": 29.872,
+     "end": 30.01
     },
     {
-     "word": "live",
-     "start": 23.408,
-     "end": 23.515
+     "word": "I",
+     "start": 30.016,
+     "end": 30.079
     },
     {
-     "word": "in",
-     "start": 23.527,
-     "end": 23.565
+     "word": "got",
+     "start": 30.085,
+     "end": 30.204
+    },
+    {
+     "word": "an",
+     "start": 30.21,
+     "end": 30.26
+    },
+    {
+     "word": "idea.",
+     "start": 30.266,
+     "end": 30.541
+    },
+    {
+     "word": "A",
+     "start": 30.947,
+     "end": 31.01
+    },
+    {
+     "word": "big",
+     "start": 31.016,
+     "end": 31.16
+    },
+    {
+     "word": "enough",
+     "start": 31.166,
+     "end": 31.322
+    },
+    {
+     "word": "secret",
+     "start": 31.329,
+     "end": 31.61
+    },
+    {
+     "word": "could",
+     "start": 31.616,
+     "end": 31.722
+    },
+    {
+     "word": "make",
+     "start": 31.729,
+     "end": 31.841
     },
     {
      "word": "a",
-     "start": 23.577,
-     "end": 23.608
+     "start": 31.847,
+     "end": 31.885
     },
     {
-     "word": "dollhouse",
-     "start": 23.621,
-     "end": 23.871
+     "word": "living",
+     "start": 31.891,
+     "end": 32.104
+    },
+    {
+     "word": "rope.",
+     "start": 32.11,
+     "end": 32.279
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "But I'd have to whisper.",
+   "start": 32.458,
+   "end": 33.323,
+   "words": [
+    {
+     "word": "But",
+     "start": 32.498,
+     "end": 32.605
+    },
+    {
+     "word": "I'd",
+     "start": 32.611,
+     "end": 32.698
+    },
+    {
+     "word": "have",
+     "start": 32.705,
+     "end": 32.855
+    },
+    {
+     "word": "to",
+     "start": 32.861,
+     "end": 32.923
+    },
+    {
+     "word": "whisper.",
+     "start": 32.93,
+     "end": 33.223
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "\"I ate the last cookie.\" A field mouse. It dangled 1 foot.",
+   "start": 33.403,
+   "end": 36.412,
+   "words": [
+    {
+     "word": "\"I",
+     "start": 33.443,
+     "end": 33.55
+    },
+    {
+     "word": "ate",
+     "start": 33.556,
+     "end": 33.675
+    },
+    {
+     "word": "the",
+     "start": 33.681,
+     "end": 33.743
+    },
+    {
+     "word": "last",
+     "start": 33.75,
+     "end": 33.962
+    },
+    {
+     "word": "cookie.\"",
+     "start": 33.968,
+     "end": 34.193
+    },
+    {
+     "word": "A",
+     "start": 34.6,
+     "end": 34.65
+    },
+    {
+     "word": "field",
+     "start": 34.656,
+     "end": 34.868
+    },
+    {
+     "word": "mouse.",
+     "start": 34.875,
+     "end": 35.125
+    },
+    {
+     "word": "It",
+     "start": 35.556,
+     "end": 35.675
+    },
+    {
+     "word": "dangled",
+     "start": 35.681,
+     "end": 35.95
+    },
+    {
+     "word": "1",
+     "start": 35.956,
+     "end": 36.106
+    },
+    {
+     "word": "foot.",
+     "start": 36.112,
+     "end": 36.312
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "\"I drew on Mom's car.\" A hamster. 3 feet. Still short.",
+   "start": 36.492,
+   "end": 39.848,
+   "words": [
+    {
+     "word": "\"I",
+     "start": 36.542,
+     "end": 36.74
+    },
+    {
+     "word": "drew",
+     "start": 36.74,
+     "end": 37.036
+    },
+    {
+     "word": "on",
+     "start": 37.036,
+     "end": 37.233
+    },
+    {
+     "word": "Mom's",
+     "start": 37.233,
+     "end": 37.578
+    },
+    {
+     "word": "car.\"",
+     "start": 37.578,
+     "end": 37.924
+    },
+    {
+     "word": "A",
+     "start": 37.924,
+     "end": 38.072
+    },
+    {
+     "word": "hamster.",
+     "start": 38.072,
+     "end": 38.565
+    },
+    {
+     "word": "3",
+     "start": 38.565,
+     "end": 38.713
+    },
+    {
+     "word": "feet.",
+     "start": 38.713,
+     "end": 39.058
+    },
+    {
+     "word": "Still",
+     "start": 39.058,
+     "end": 39.404
+    },
+    {
+     "word": "short.",
+     "start": 39.404,
+     "end": 39.798
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "\"I pretend to sleep when Dad calls.\" A guinea pig. 6 feet. Slips back.",
+   "start": 39.928,
+   "end": 43.79,
+   "words": [
+    {
+     "word": "\"I",
+     "start": 39.978,
+     "end": 40.155
+    },
+    {
+     "word": "pretend",
+     "start": 40.155,
+     "end": 40.554
+    },
+    {
+     "word": "to",
+     "start": 40.554,
+     "end": 40.731
+    },
+    {
+     "word": "sleep",
+     "start": 40.731,
+     "end": 41.041
+    },
+    {
+     "word": "when",
+     "start": 41.041,
+     "end": 41.306
+    },
+    {
+     "word": "Dad",
+     "start": 41.306,
+     "end": 41.527
+    },
+    {
+     "word": "calls.\"",
+     "start": 41.527,
+     "end": 41.926
+    },
+    {
+     "word": "A",
+     "start": 41.926,
+     "end": 42.058
+    },
+    {
+     "word": "guinea",
+     "start": 42.058,
+     "end": 42.413
+    },
+    {
+     "word": "pig.",
+     "start": 42.413,
+     "end": 42.678
+    },
+    {
+     "word": "6",
+     "start": 42.678,
+     "end": 42.811
+    },
+    {
+     "word": "feet.",
+     "start": 42.811,
+     "end": 43.121
+    },
+    {
+     "word": "Slips",
+     "start": 43.121,
+     "end": 43.43
+    },
+    {
+     "word": "back.",
+     "start": 43.43,
+     "end": 43.74
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "I was out of secrets. Except one. The thing I never tell anyone.",
+   "start": 43.87,
+   "end": 47.047,
+   "words": [
+    {
+     "word": "I",
+     "start": 43.91,
+     "end": 43.992
+    },
+    {
+     "word": "was",
+     "start": 43.998,
+     "end": 44.11
+    },
+    {
+     "word": "out",
+     "start": 44.117,
+     "end": 44.21
+    },
+    {
+     "word": "of",
+     "start": 44.217,
+     "end": 44.273
+    },
+    {
+     "word": "secrets.",
+     "start": 44.279,
+     "end": 44.66
+    },
+    {
+     "word": "Except",
+     "start": 45.067,
+     "end": 45.335
+    },
+    {
+     "word": "one.",
+     "start": 45.342,
+     "end": 45.529
+    },
+    {
+     "word": "The",
+     "start": 45.96,
+     "end": 46.042
+    },
+    {
+     "word": "thing",
+     "start": 46.048,
+     "end": 46.223
+    },
+    {
+     "word": "I",
+     "start": 46.229,
+     "end": 46.267
+    },
+    {
+     "word": "never",
+     "start": 46.273,
+     "end": 46.479
+    },
+    {
+     "word": "tell",
+     "start": 46.485,
+     "end": 46.648
+    },
+    {
+     "word": "anyone.",
+     "start": 46.654,
+     "end": 46.948
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "\"I'm scared Dad won't come back.\"",
+   "start": 47.127,
+   "end": 48.311,
+   "words": [
+    {
+     "word": "\"I'm",
+     "start": 47.167,
+     "end": 47.28
+    },
+    {
+     "word": "scared",
+     "start": 47.286,
+     "end": 47.524
+    },
+    {
+     "word": "Dad",
+     "start": 47.53,
+     "end": 47.699
+    },
+    {
+     "word": "won't",
+     "start": 47.705,
+     "end": 47.849
+    },
+    {
+     "word": "come",
+     "start": 47.855,
+     "end": 47.992
+    },
+    {
+     "word": "back.\"",
+     "start": 47.999,
+     "end": 48.211
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Poof. A capybara the size of a sofa. Then another. And another.",
+   "start": 48.391,
+   "end": 52.019,
+   "words": [
+    {
+     "word": "Poof.",
+     "start": 48.431,
+     "end": 48.669
+    },
+    {
+     "word": "A",
+     "start": 49.081,
+     "end": 49.144
+    },
+    {
+     "word": "capybara",
+     "start": 49.15,
+     "end": 49.55
+    },
+    {
+     "word": "the",
+     "start": 49.556,
+     "end": 49.619
+    },
+    {
+     "word": "size",
+     "start": 49.625,
+     "end": 49.85
+    },
+    {
+     "word": "of",
+     "start": 49.856,
+     "end": 49.913
+    },
+    {
+     "word": "a",
+     "start": 49.919,
+     "end": 49.956
+    },
+    {
+     "word": "sofa.",
+     "start": 49.963,
+     "end": 50.25
+    },
+    {
+     "word": "Then",
+     "start": 50.669,
+     "end": 50.806
+    },
+    {
+     "word": "another.",
+     "start": 50.813,
+     "end": 51.088
+    },
+    {
+     "word": "And",
+     "start": 51.519,
+     "end": 51.631
+    },
+    {
+     "word": "another.",
+     "start": 51.638,
+     "end": 51.919
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Leo grabs the rope. Pulled up dripping. The capybaras don't stop coming.",
+   "start": 52.099,
+   "end": 55.464,
+   "words": [
+    {
+     "word": "Leo",
+     "start": 52.139,
+     "end": 52.346
+    },
+    {
+     "word": "grabs",
+     "start": 52.352,
+     "end": 52.583
+    },
+    {
+     "word": "the",
+     "start": 52.589,
+     "end": 52.646
+    },
+    {
+     "word": "rope.",
+     "start": 52.652,
+     "end": 52.852
+    },
+    {
+     "word": "Pulled",
+     "start": 53.258,
+     "end": 53.414
+    },
+    {
+     "word": "up",
+     "start": 53.421,
+     "end": 53.527
+    },
+    {
+     "word": "dripping.",
+     "start": 53.533,
+     "end": 53.808
+    },
+    {
+     "word": "The",
+     "start": 54.239,
+     "end": 54.314
+    },
+    {
+     "word": "capybaras",
+     "start": 54.321,
+     "end": 54.746
+    },
+    {
+     "word": "don't",
+     "start": 54.752,
+     "end": 54.902
+    },
+    {
+     "word": "stop",
+     "start": 54.908,
+     "end": 55.108
+    },
+    {
+     "word": "coming.",
+     "start": 55.114,
+     "end": 55.364
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "\"I'm scared too,\" Leo whispers. A second rope drops beside the first.",
+   "start": 55.544,
+   "end": 58.603,
+   "words": [
+    {
+     "word": "\"I'm",
+     "start": 55.584,
+     "end": 55.703
+    },
+    {
+     "word": "scared",
+     "start": 55.709,
+     "end": 55.953
+    },
+    {
+     "word": "too,\"",
+     "start": 55.959,
+     "end": 56.122
+    },
+    {
+     "word": "Leo",
+     "start": 56.228,
+     "end": 56.409
+    },
+    {
+     "word": "whispers.",
+     "start": 56.416,
+     "end": 56.778
+    },
+    {
+     "word": "A",
+     "start": 57.178,
+     "end": 57.234
+    },
+    {
+     "word": "second",
+     "start": 57.241,
+     "end": 57.484
+    },
+    {
+     "word": "rope",
+     "start": 57.491,
+     "end": 57.653
+    },
+    {
+     "word": "drops",
+     "start": 57.659,
+     "end": 57.903
+    },
+    {
+     "word": "beside",
+     "start": 57.909,
+     "end": 58.153
+    },
+    {
+     "word": "the",
+     "start": 58.159,
+     "end": 58.203
+    },
+    {
+     "word": "first.",
+     "start": 58.209,
+     "end": 58.503
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "The exterminator quit Tuesday. He wears noise-canceling headphones now.",
+   "start": 58.683,
+   "end": 61.548,
+   "words": [
+    {
+     "word": "The",
+     "start": 58.723,
+     "end": 58.792
+    },
+    {
+     "word": "exterminator",
+     "start": 58.798,
+     "end": 59.267
+    },
+    {
+     "word": "quit",
+     "start": 59.273,
+     "end": 59.455
+    },
+    {
+     "word": "Tuesday.",
+     "start": 59.461,
+     "end": 59.767
+    },
+    {
+     "word": "He",
+     "start": 60.173,
+     "end": 60.273
+    },
+    {
+     "word": "wears",
+     "start": 60.28,
+     "end": 60.461
+    },
+    {
+     "word": "noise-canceling",
+     "start": 60.467,
+     "end": 60.923
+    },
+    {
+     "word": "headphones",
+     "start": 60.93,
+     "end": 61.261
     },
     {
      "word": "now.",
-     "start": 23.877,
-     "end": 24.052
-    },
-    {
-     "word": "She",
-     "start": 24.458,
-     "end": 24.577
-    },
-    {
-     "word": "smiled.",
-     "start": 24.59,
-     "end": 24.883
-    },
-    {
-     "word": "\"Cozy,",
-     "start": 25.321,
-     "end": 25.552
-    },
-    {
-     "word": "right?\"",
-     "start": 25.665,
-     "end": 25.858
+     "start": 61.267,
+     "end": 61.448
     }
    ]
   }
