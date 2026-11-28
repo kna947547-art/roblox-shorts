@@ -41,16 +41,22 @@ jobs:
 
       - name: Run setup (installs Chrome & ffmpeg)
         run: node setup.mjs
+        env:
+          DEBUG: 'puppeteer:*'
 
       - name: Render video (draft)
         if: github.event.inputs.mode == 'draft'
         run: |
-          node render.mjs video --draft --res ${{ github.event.inputs.resolution }}
+          node render.mjs video --draft --res ${{ github.event.inputs.resolution }} 2>&1
+        env:
+          FK_READY_TIMEOUT: 300000
 
       - name: Render video (full)
         if: github.event.inputs.mode == 'full'
         run: |
-          node render.mjs video --res ${{ github.event.inputs.resolution }}
+          node render.mjs video --res ${{ github.event.inputs.resolution }} 2>&1
+        env:
+          FK_READY_TIMEOUT: 600000
 
       - name: Upload video artifact
         uses: actions/upload-artifact@v4
