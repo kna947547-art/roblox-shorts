@@ -418,11 +418,15 @@
         },
         {
           "on": "Pocket",
-          "frame": "face",
+          "frame": "medium",
           "who": [
-            "me"
+            "me",
+            "teacher"
           ],
-          "face": "smirk",
+          "face": {
+            "me": "smirk",
+            "teacher": "worried"
+          },
           "does": "Me into phone: 'Sir, it's a Matchbox now. Pocket it.' Teacher sighs."
         }
       ],
@@ -492,10 +496,14 @@
           "on": "she",
           "frame": "medium",
           "who": [
-            "me",
-            "mom"
+            "mom",
+            "me"
           ],
-          "does": "Me recoils, shocked"
+          "face": {
+            "mom": "happy",
+            "me": "neutral"
+          },
+          "does": "Mom smiles warmly. Me looks around at tiny furniture."
         },
         {
           "on": "Cozy",
