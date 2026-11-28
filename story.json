@@ -23,7 +23,7 @@
     },
     {
       "name": "mom",
-      "preset": "adult",
+      "preset": "mom",
       "skin": "cool",
       "top": {
         "kind": "blouse",
@@ -42,7 +42,7 @@
     },
     {
       "name": "dad",
-      "preset": "adult",
+      "preset": "flannel dad",
       "skin": "warm",
       "top": {
         "kind": "flannel",
@@ -80,7 +80,7 @@
     },
     {
       "name": "teacher",
-      "preset": "adult",
+      "preset": "flannel dad",
       "skin": "neutral",
       "top": {
         "kind": "cardigan",
@@ -99,7 +99,7 @@
     },
     {
       "name": "neighbor",
-      "preset": "adult",
+      "preset": "flannel dad",
       "skin": "warm",
       "top": {
         "kind": "sweater",
