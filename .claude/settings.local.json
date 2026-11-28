@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node *)",
+      "Bash(npx puppeteer *)",
+      "Bash(PUPPETEER_EXECUTABLE_PATH=/data/data/com.termux/files/home/.cache/puppeteer/chrome/linux_arm-158.0.8127.88/chrome-linux-arm64/chrome node *)",
+      "Bash(/data/data/com.termux/files/home/.cache/puppeteer/chrome/linux_arm-158.0.8127.88/chrome-linux-arm64/chrome *)",
+      "Bash(command -v chromium)",
+      "Bash(command -v chrome)",
+      "Bash(command -v google-chrome)",
+      "Bash(pkg search *)",
+      "Bash(pkg install *)",
+      "Bash(proot-distro install *)",
+      "Bash(proot-distro login *)",
+      "Bash(FK_GL=software node *)"
+    ]
+  }
+}
