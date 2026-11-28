@@ -4,7 +4,7 @@
   "cast": [
     {
       "name": "me",
-      "preset": "teen",
+      "preset": "drip teen",
       "skin": "warm",
       "top": {
         "kind": "hoodie",
@@ -61,7 +61,7 @@
     },
     {
       "name": "bully",
-      "preset": "teen",
+      "preset": "drip teen",
       "skin": "neutral",
       "top": {
         "kind": "hoodie",
