@@ -192,7 +192,8 @@
           "does": "Mom stands tall in kitchen, arms crossed. Me leans on counter, watching."
         }
       ],
-      "scene": "mom-shrinks"
+      "scene": "mom-shrinks",
+      "style": "comedy"
     },
     {
       "line": "She knocked her coffee. The mug became a thimble.",
@@ -215,7 +216,8 @@
           "does": "Mug hits counter and POOF — instantly a thimble. Tiny steam curl."
         }
       ],
-      "scene": "mom-shrinks"
+      "scene": "mom-shrinks",
+      "style": "comedy"
     },
     {
       "line": "Dad left his socks out. His truck fit in a shoebox.",
@@ -244,7 +246,8 @@
           "does": "Dad stares at shoebox where truck was. Me holds up actual shoebox: 'Keys?'"
         }
       ],
-      "scene": "mom-shrinks"
+      "scene": "mom-shrinks",
+      "style": "comedy"
     },
     {
       "line": "The neighbor's yapping dog barked. Mom glanced. Poof — hamster.",
@@ -276,7 +279,8 @@
           "does": "Dog POOFS into a hamster mid-bark. Tiny squeak. Neighbor blinks, picks it up."
         }
       ],
-      "scene": "mom-shrinks"
+      "scene": "mom-shrinks",
+      "style": "comedy"
     },
     {
       "line": "I said, \"Mom, that's a Chihuahua.\" She said, \"Was.\"",
@@ -305,7 +309,8 @@
           "does": "Mom deadpans: 'Was.' Returns to reading. One word, maximum damage."
         }
       ],
-      "scene": "mom-shrinks"
+      "scene": "mom-shrinks",
+      "style": "comedy"
     },
     {
       "line": "Bully stole my lunch. Mom frowned. His backpack shrank to a thimble.",
@@ -343,7 +348,8 @@
           "does": "Bully holds thimble-sized backpack. Lunch bag now a crumb. Stares at mom, terrified."
         }
       ],
-      "scene": "mom-shrinks"
+      "scene": "mom-shrinks",
+      "style": "comedy"
     },
     {
       "line": "He screamed, \"My Switch!\" I said, \"Bro, carry a purse next time.\"",
@@ -372,7 +378,8 @@
           "does": "Over bully's shoulder: Me shrugs. 'Bro, carry a purse next time.' Bully fumes."
         }
       ],
-      "scene": "mom-shrinks"
+      "scene": "mom-shrinks",
+      "style": "comedy"
     },
     {
       "line": "Teacher called: \"Your mom shrank the principal's car.\" I said, \"Sir, it's a Matchbox now. Pocket it.\"",
@@ -419,7 +426,8 @@
           "does": "Me into phone: 'Sir, it's a Matchbox now. Pocket it.' Teacher sighs."
         }
       ],
-      "scene": "mom-shrinks"
+      "scene": "mom-shrinks",
+      "style": "comedy"
     },
     {
       "line": "Dad yelled, \"Honey, the mortgage!\" Mom sighed. The house shrank.",
@@ -458,7 +466,8 @@
           "does": "Mom recoils, shocked"
         }
       ],
-      "scene": "mom-shrinks"
+      "scene": "mom-shrinks",
+      "style": "comedy"
     },
     {
       "line": "We live in a dollhouse now. She smiled. \"Cozy, right?\"",
