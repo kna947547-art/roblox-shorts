@@ -507,7 +507,8 @@
           "does": "Mom tilts head, genuine smile: 'Cozy, right?'"
         }
       ],
-      "scene": "mom-shrinks"
+      "scene": "mom-shrinks",
+      "style": "town"
     }
   ],
   "narrator": "me",
