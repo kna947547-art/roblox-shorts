@@ -1,30 +1,36 @@
-line 1 at kitchen: "My mom shrinks things when she's mad."
+line 1 at mainstreet: "In this town, you only get one row."
   people: (no blocking)
   things: (none)
-line 2 at kitchen: "She knocked her coffee. The mug became a thimble."
+line 2 at mainstreet: "Not one row per person. One row. Total."
   people: (no blocking)
-  things: coffee mug HELD by mom
-line 3 at kitchen: "Dad left his socks out. His truck fit in a shoebox."
+  things: survey stake down (narrator)
+line 3 at mainstreet: "The newcomer asked, "Which row is mine?""
   people: (no blocking)
-  things: coffee mug HELD by mom
-line 4 at livingroom: "The neighbor's yapping dog barked. Mom glanced. Poof — hamst"
+  things: survey stake down (narrator)
+line 4 at mainstreet: "The mayor said, "Your row starts where the last person's end"
   people: (no blocking)
-  things: hamster down (neighbor)
-line 5 at livingroom: "I said, "Mom, that's a Chihuahua." She said, "Was.""
+  things: survey stake down (narrator)
+line 5 at shop: "The shopkeeper sells row by the inch."
   people: (no blocking)
-  things: hamster down (neighbor)
-line 6 at street: "Bully stole my lunch. Mom frowned. His backpack shrank to a "
+  things: ruler down (shopkeeper)
+line 6 at shop: "The kid bought a bubble. It popped exactly on the string."
   people: (no blocking)
-  things: (none)
-line 7 at street: "He screamed, "My Switch!" I said, "Bro, carry a purse next t"
+  things: ruler down (shopkeeper)
+line 7 at shop: "The mayor's cat has nine lives. All on the row."
   people: (no blocking)
-  things: (none)
-line 8 at schooloffice: "Teacher called: "Your mom shrank the principal's car." I sai"
-  people: (no blocking)
-  things: phone HELD by teacher
-line 9 at foyer: "Dad yelled, "Honey, the mortgage!" Mom sighed. The house shr"
+  things: ruler down (shopkeeper)
+line 8 at townhall: "At town hall, the row decides the vote."
   people: (no blocking)
   things: (none)
-line 10 at foyer: "We live in a dollhouse now. She smiled. "Cozy, right?""
+line 9 at townhall: "The newcomer tried to step off. The row followed."
   people: (no blocking)
   things: (none)
+line 10 at townhall: "Now the town has two rows. The newcomer's. And everyone else"
+  people: (no blocking)
+  things: (none)
+line 11 at park: "The kid looked at both. Said, "Same row. Different ends.""
+  people: (no blocking)
+  things: (none)
+line 12 at park: "The mayor smiled. "Welcome to the row." The string tied itse"
+  people: (no blocking)
+  things: red string bow down (mayor)

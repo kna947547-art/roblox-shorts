@@ -2628,5 +2628,212 @@
   "source": "shuriken.studio",
   "rigged": {},
   "night": null
+ },
+ "sk-park-gazebo": {
+  "title": "park gazebo",
+  "class": "prop",
+  "kit": "shuriken:town-streets",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-park-footbridge": {
+  "title": "park footbridge",
+  "class": "prop",
+  "kit": "shuriken:town-streets",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-town-dog-park": {
+  "title": "town dog park",
+  "class": "prop",
+  "kit": "shuriken:town-streets",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-town-flower-bed-set": {
+  "title": "town flower bed set",
+  "class": "prop",
+  "kit": "shuriken:town-streets",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-park-picnic-area": {
+  "title": "park picnic area",
+  "class": "prop",
+  "kit": "shuriken:town-streets",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-outdoor-fitness-park": {
+  "title": "outdoor fitness park",
+  "class": "prop",
+  "kit": "shuriken:town-streets",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-founder-statue-monument": {
+  "title": "founder statue monument",
+  "class": "prop",
+  "kit": "shuriken:town-streets",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-town-streetlight-set": {
+  "title": "town streetlight set",
+  "class": "prop",
+  "kit": "shuriken:town-streets",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-low-poly-skate-park": {
+  "title": "low poly skate park",
+  "class": "prop",
+  "kit": "shuriken:town-streets",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-low-poly-playground-set": {
+  "title": "low poly playground set",
+  "class": "prop",
+  "kit": "shuriken:city",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-park-fish-fountain": {
+  "title": "park fish fountain",
+  "class": "prop",
+  "kit": "shuriken:city",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-low-poly-park-props": {
+  "title": "low poly park props",
+  "class": "prop",
+  "kit": "shuriken:city",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-low-poly-food-truck": {
+  "title": "low poly food truck",
+  "class": "vehicle",
+  "kit": "shuriken:city",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-street-hot-dog-cart": {
+  "title": "street hot dog cart",
+  "class": "prop",
+  "kit": "shuriken:city",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-street-market-tents": {
+  "title": "street market tents",
+  "class": "prop",
+  "kit": "shuriken:city",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-green-newsstand-kiosk": {
+  "title": "green newsstand kiosk",
+  "class": "prop",
+  "kit": "shuriken:city",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-low-poly-duck-pond": {
+  "title": "low poly duck pond",
+  "class": "prop",
+  "kit": "shuriken:farm",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-low-poly-fruit-trees": {
+  "title": "low poly fruit trees",
+  "class": "prop",
+  "kit": "shuriken:farm",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-japanese-koi-garden": {
+  "title": "japanese koi garden",
+  "class": "prop",
+  "kit": "shuriken:japanese-town",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-red-arched-garden-bridge": {
+  "title": "red arched garden bridge",
+  "class": "prop",
+  "kit": "shuriken:japanese-town",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-zen-rock-garden": {
+  "title": "zen rock garden",
+  "class": "prop",
+  "kit": "shuriken:japanese-town",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-japanese-bamboo-garden-set": {
+  "title": "japanese bamboo garden set",
+  "class": "prop",
+  "kit": "shuriken:japanese-town",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
+ },
+ "sk-village-square-fountain": {
+  "title": "village square fountain",
+  "class": "prop",
+  "kit": "shuriken:medieval-village",
+  "units": "studs",
+  "source": "shuriken.studio",
+  "rigged": {},
+  "night": null
  }
 }

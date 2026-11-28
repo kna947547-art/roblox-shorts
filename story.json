@@ -1,15 +1,82 @@
 {
-  "kind": "comedy",
-  "title": "My Mom SHRINKS Things When She's Mad!",
-  "fps": 24,
+  "kind": "town",
+  "genre": "comedy",
+  "title": "In This Town, You Only Get One Row",
+  "make": {
+    "survey stake": [
+      {
+        "shape": "stick",
+        "color": "#ff3333",
+        "size": 2
+      },
+      {
+        "shape": "cone",
+        "color": "#ff6666",
+        "size": 0.4,
+        "at": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "ruler": [
+      {
+        "shape": "box",
+        "color": "#e8c070",
+        "size": [
+          6,
+          0.5,
+          0.3
+        ]
+      },
+      {
+        "shape": "stick",
+        "color": "#333333",
+        "size": 0.2,
+        "at": [
+          0,
+          0.3,
+          0
+        ]
+      }
+    ],
+    "red string bow": [
+      {
+        "shape": "ball",
+        "color": "#ff3333",
+        "size": 0.3
+      },
+      {
+        "shape": "ball",
+        "color": "#ff3333",
+        "size": 0.3,
+        "at": [
+          0.4,
+          0,
+          0
+        ]
+      },
+      {
+        "shape": "stick",
+        "color": "#ff3333",
+        "size": 0.15,
+        "at": [
+          0,
+          -0.3,
+          0
+        ]
+      }
+    ]
+  },
   "cast": [
     {
-      "name": "me",
+      "name": "narrator",
       "preset": "drip teen",
       "skin": "warm",
       "top": {
         "kind": "hoodie",
-        "color": "#008080"
+        "color": "#2f4a6a"
       },
       "pants": {
         "kind": "jeans",
@@ -20,525 +87,454 @@
         "color": "#3d2b1f"
       },
       "height": "average",
-      "why": "the narrator, watches mom shrink everything with deadpan roasts"
+      "why": "deadpan tour guide, knows the rule but still tests it"
     },
     {
-      "name": "mom",
-      "preset": "mom",
+      "name": "newcomer",
+      "preset": "gen alpha kid",
+      "skin": "neutral",
+      "top": {
+        "kind": "graphic",
+        "color": "#1c1c22",
+        "text": "WHY"
+      },
+      "pants": {
+        "kind": "cargo",
+        "color": "#2b2f3c"
+      },
+      "hair": {
+        "style": "fluffy",
+        "color": "#e8c070"
+      },
+      "height": "short",
+      "why": "just moved here, doesn't believe one row is real"
+    },
+    {
+      "name": "mayor",
+      "preset": "flannel dad",
+      "skin": "warm",
+      "top": {
+        "kind": "plaid",
+        "color": "#a8282c",
+        "inner": "#1c1c22"
+      },
+      "pants": {
+        "kind": "jeans",
+        "color": "#2b2f3c"
+      },
+      "hair": {
+        "style": "wolf",
+        "color": "#3a2a20"
+      },
+      "height": "tall",
+      "why": "enforces the row rule with cheerful menace"
+    },
+    {
+      "name": "shopkeeper",
+      "preset": "cozy girl",
       "skin": "cool",
       "top": {
-        "kind": "blouse",
-        "color": "#e8c8d0"
+        "kind": "fairisle",
+        "color": "#8a6a4e",
+        "inner": "#3a2a20"
       },
       "pants": {
-        "kind": "mom jeans",
-        "color": "#4a5d6e"
+        "kind": "ripped",
+        "color": "#3e5a8a"
       },
       "hair": {
-        "style": "bob",
-        "color": "#5d4e37"
-      },
-      "height": "tall",
-      "why": "silent giant — one frown shrinks anything, never speaks much"
-    },
-    {
-      "name": "dad",
-      "preset": "flannel dad",
-      "skin": "warm",
-      "top": {
-        "kind": "flannel",
-        "color": "#cc4444"
-      },
-      "pants": {
-        "kind": "cargo shorts",
-        "color": "#8b7355"
-      },
-      "hair": {
-        "style": "balding",
-        "color": "#3d2b1f"
-      },
-      "height": "tall",
-      "why": "oblivious, loses his truck and house to mom's moods"
-    },
-    {
-      "name": "bully",
-      "preset": "drip teen",
-      "skin": "neutral",
-      "top": {
-        "kind": "hoodie",
-        "color": "#222222"
-      },
-      "pants": {
-        "kind": "jeans",
-        "color": "#111111"
-      },
-      "hair": {
-        "style": "buzz",
-        "color": "#1a1a1a"
-      },
-      "height": "tall",
-      "why": "steals lunch, gets backpack shrunk, learns nothing"
-    },
-    {
-      "name": "teacher",
-      "preset": "flannel dad",
-      "skin": "neutral",
-      "top": {
-        "kind": "cardigan",
-        "color": "#6b8e6b"
-      },
-      "pants": {
-        "kind": "slacks",
-        "color": "#3d4a3d"
-      },
-      "hair": {
-        "style": "bun",
-        "color": "#4a4a4a"
+        "style": "fluffy",
+        "color": "#5a3a26"
       },
       "height": "average",
-      "why": "calls home about the principal's Matchbox car"
+      "why": "runs the only shop, her register IS the row"
     },
     {
-      "name": "neighbor",
-      "preset": "flannel dad",
+      "name": "kid",
+      "preset": "straw hat kid",
       "skin": "warm",
       "top": {
-        "kind": "sweater",
-        "color": "#ffaa00"
+        "kind": "plaid",
+        "color": "#2f4a8a",
+        "inner": "#d8c8a8"
       },
       "pants": {
-        "kind": "jeans",
-        "color": "#4a4a4a"
+        "kind": "jeans"
       },
       "hair": {
-        "style": "curly",
-        "color": "#8b5a2b"
+        "style": "messy",
+        "color": "#1f1a18"
       },
-      "height": "average",
-      "why": "yapping dog becomes a hamster, barely notices"
+      "height": "short",
+      "why": "born here, knows every loophole and exploits none"
     }
   ],
-  "make": {
-    "coffee mug": [
-      {
-        "shape": "cone",
-        "color": "#ffffff",
-        "size": 1.2
-      },
-      {
-        "shape": "stick",
-        "color": "#888888",
-        "size": 0.3,
-        "at": [
-          0.6,
-          0,
-          0
-        ]
-      }
-    ]
-  },
   "places": [
     {
-      "name": "kitchen",
-      "lines": "1-3",
-      "build": "building:house:kitchen",
-      "seed": 8841,
+      "name": "mainstreet",
+      "lines": "1-4",
+      "build": "world:suburb",
+      "seed": 1101,
       "theme": "sunny"
     },
     {
-      "name": "livingroom",
-      "lines": "4-5",
+      "name": "shop",
+      "lines": "5-7",
+      "build": "room:diner",
+      "seed": 1102,
+      "theme": "pastel"
+    },
+    {
+      "name": "townhall",
+      "lines": "8-10",
       "build": "building:house:living room",
-      "seed": 8842,
+      "seed": 1103,
       "theme": "sunny"
     },
     {
-      "name": "street",
-      "lines": "6-7",
-      "build": "city:street",
-      "seed": 8843,
-      "theme": "sunny"
-    },
-    {
-      "name": "schooloffice",
-      "lines": "8",
-      "build": "building:high school:office",
-      "seed": 8844,
-      "theme": "sunny"
-    },
-    {
-      "name": "foyer",
-      "lines": "9-10",
-      "build": "room:hallway",
-      "seed": 8845,
-      "theme": "sunny"
+      "name": "park",
+      "lines": "11-12",
+      "build": "world:park",
+      "seed": 1104,
+      "theme": "pastel"
     }
   ],
   "beats": [
     {
-      "line": "My mom shrinks things when she's mad.",
-      "place": "kitchen",
+      "line": "In this town, you only get one row.",
+      "place": "mainstreet",
       "shots": [
         {
           "on": 0,
           "frame": "wide",
           "who": [
-            "mom",
-            "me"
+            "narrator",
+            "newcomer"
           ],
           "face": {
-            "mom": "neutral",
-            "me": "smirk"
+            "narrator": "cool",
+            "newcomer": "oh"
           },
-          "does": "Mom stands tall in kitchen, arms crossed. Me leans on counter, watching."
+          "does": "Wide down Main Street. Every house, every car, every tree — perfectly aligned in one straight row. Narrator leans on sign: 'Population 47. One Row.' Newcomer squints."
         }
       ],
-      "scene": "mom-shrinks",
-      "style": "town"
+      "style": "town",
+      "see": "The rule made visible: the whole town is one line.",
+      "scene": "story"
     },
     {
-      "line": "She knocked her coffee. The mug became a thimble.",
-      "place": "kitchen",
+      "line": "Not one row per person. One row. Total.",
+      "place": "mainstreet",
       "shots": [
         {
           "on": 0,
           "frame": "medium",
           "who": [
-            "mom"
-          ],
-          "face": "oh",
-          "does": "Mom gestures, elbow catches mug. It tips."
-        },
-        {
-          "on": "thimble",
-          "frame": "insert",
-          "who": "thing",
-          "thing": "coffee mug",
-          "does": "Mug hits counter and POOF — instantly a thimble. Tiny steam curl."
-        }
-      ],
-      "scene": "mom-shrinks",
-      "style": "town"
-    },
-    {
-      "line": "Dad left his socks out. His truck fit in a shoebox.",
-      "place": "kitchen",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "dad"
-          ],
-          "face": "grin",
-          "does": "Dad shuffles in, socks on floor, keys in hand, whistling."
-        },
-        {
-          "on": "shoebox",
-          "frame": "medium",
-          "who": [
-            "dad",
-            "me"
-          ],
-          "face": {
-            "dad": "shock",
-            "me": "smirk"
-          },
-          "does": "Dad stares at shoebox where truck was. Me holds up actual shoebox: 'Keys?'"
-        }
-      ],
-      "scene": "mom-shrinks",
-      "style": "town"
-    },
-    {
-      "line": "The neighbor's yapping dog barked. Mom glanced. Poof — hamster.",
-      "place": "livingroom",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "neighbor"
-          ],
-          "face": "shout",
-          "does": "Through living room window: neighbor's tiny yapping dog at fence, barking huge sound waves."
-        },
-        {
-          "on": "glanced",
-          "frame": "face",
-          "who": [
-            "mom"
-          ],
-          "face": "mad",
-          "does": "Mom turns head slightly. Just a glance."
-        },
-        {
-          "on": "hamster",
-          "frame": "insert",
-          "who": "thing",
-          "thing": "hamster",
-          "does": "Dog POOFS into a hamster mid-bark. Tiny squeak. Neighbor blinks, picks it up."
-        }
-      ],
-      "scene": "mom-shrinks",
-      "style": "town"
-    },
-    {
-      "line": "I said, \"Mom, that's a Chihuahua.\" She said, \"Was.\"",
-      "place": "livingroom",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "ots",
-          "who": [
-            "me",
-            "mom"
-          ],
-          "face": {
-            "me": "smirk",
-            "mom": "cool"
-          },
-          "does": "Over mom's shoulder: Me points at hamster. 'Mom, that's a Chihuahua.'"
-        },
-        {
-          "on": "Was",
-          "frame": "face",
-          "who": [
-            "mom"
+            "narrator"
           ],
           "face": "smirk",
-          "does": "Mom deadpans: 'Was.' Returns to reading. One word, maximum damage."
+          "does": "Narrator taps sign. 'One row. Singular. Shared.'"
+        },
+        {
+          "on": "Total",
+          "frame": "insert",
+          "who": "thing",
+          "thing": "survey stake",
+          "does": "Insert: a single survey stake in the ground. A red string runs from it — through every doorway, every window, the mayor's hat, the dog's tail."
         }
       ],
-      "scene": "mom-shrinks",
-      "style": "town"
+      "style": "town",
+      "see": "The physical string connecting everything.",
+      "scene": "story"
     },
     {
-      "line": "Bully stole my lunch. Mom frowned. His backpack shrank to a thimble.",
-      "place": "street",
+      "line": "The newcomer asked, \"Which row is mine?\"",
+      "place": "mainstreet",
       "shots": [
         {
           "on": 0,
-          "frame": "wide",
-          "who": [
-            "bully",
-            "me"
-          ],
-          "face": {
-            "bully": "grin",
-            "me": "shock"
-          },
-          "does": "Bully snatches lunch bag from me. Laughs, backs away."
-        },
-        {
-          "on": "frowned",
-          "frame": "face",
-          "who": [
-            "mom"
-          ],
-          "face": "mad",
-          "does": "Mom steps onto porch. One frown. Bully's backpack SHRINKS — straps tighten, bully yelps."
-        },
-        {
-          "on": "thimble",
-          "frame": "low",
-          "who": [
-            "bully"
-          ],
-          "face": "shock",
-          "does": "Bully holds thimble-sized backpack. Lunch bag now a crumb. Stares at mom, terrified."
-        }
-      ],
-      "scene": "mom-shrinks",
-      "style": "town"
-    },
-    {
-      "line": "He screamed, \"My Switch!\" I said, \"Bro, carry a purse next time.\"",
-      "place": "street",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "face",
-          "who": [
-            "bully"
-          ],
-          "face": "scream",
-          "does": "Bully screams at thimble-backpack: 'My SWITCH!'"
-        },
-        {
-          "on": "purse",
           "frame": "ots",
           "who": [
-            "me",
-            "bully"
+            "newcomer",
+            "narrator"
           ],
           "face": {
-            "me": "smirk",
-            "bully": "mad"
+            "newcomer": "shout",
+            "narrator": "cool"
           },
-          "does": "Over bully's shoulder: Me shrugs. 'Bro, carry a purse next time.' Bully fumes."
-        }
-      ],
-      "scene": "mom-shrinks",
-      "style": "town"
-    },
-    {
-      "line": "Teacher called: \"Your mom shrank the principal's car.\" I said, \"Sir, it's a Matchbox now. Pocket it.\"",
-      "place": "schooloffice",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "teacher",
-            "me"
-          ],
-          "face": {
-            "teacher": "worried",
-            "me": "cool"
-          },
-          "does": "Teacher on phone, hand over receiver. Me sits opposite, unbothered."
+          "does": "Over narrator's shoulder. Newcomer gestures wildly at empty parallel space. 'Right there! I'll take that row!'"
         },
         {
-          "on": "shrank",
-          "frame": "wide",
-          "who": [
-            "teacher"
-          ],
-          "face": "shock",
-          "does": "Through office window: Principal's car in lot — POOF — becomes Matchbox car. Principal stares."
-        },
-        {
-          "on": "said",
-          "frame": "medium",
-          "who": [
-            "me",
-            "teacher"
-          ],
-          "does": "Me recoils, shocked"
-        },
-        {
-          "on": "Pocket",
-          "frame": "medium",
-          "who": [
-            "me",
-            "teacher"
-          ],
-          "face": {
-            "me": "smirk",
-            "teacher": "worried"
-          },
-          "does": "Me into phone: 'Sir, it's a Matchbox now. Pocket it.' Teacher sighs."
-        }
-      ],
-      "scene": "mom-shrinks",
-      "style": "town"
-    },
-    {
-      "line": "Dad yelled, \"Honey, the mortgage!\" Mom sighed. The house shrank.",
-      "place": "foyer",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "dad",
-            "mom",
-            "me"
-          ],
-          "face": {
-            "dad": "shout",
-            "mom": "frown",
-            "me": "oh"
-          },
-          "does": "Dad bursts in waving paper: 'Honey, the MORTGAGE!' Mom pinches bridge of nose. Sighs."
-        },
-        {
-          "on": "the",
-          "frame": "medium",
-          "who": [
-            "dad"
-          ],
-          "does": "Dad yells, arms up"
-        },
-        {
-          "on": "mom",
-          "frame": "medium",
-          "who": [
-            "mom",
-            "dad"
-          ],
-          "does": "Mom recoils, shocked"
-        }
-      ],
-      "scene": "mom-shrinks",
-      "style": "town"
-    },
-    {
-      "line": "We live in a dollhouse now. She smiled. \"Cozy, right?\"",
-      "place": "foyer",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "mom",
-            "me",
-            "dad"
-          ],
-          "face": {
-            "mom": "happy",
-            "me": "neutral",
-            "dad": "worried"
-          },
-          "does": "Wide: Tiny foyer. Mom beams. Me sits on dollhouse sofa. Dad tries to fit through dollhouse door."
-        },
-        {
-          "on": "she",
-          "frame": "medium",
-          "who": [
-            "mom",
-            "me"
-          ],
-          "face": {
-            "mom": "happy",
-            "me": "neutral"
-          },
-          "does": "Mom smiles warmly. Me looks around at tiny furniture."
-        },
-        {
-          "on": "Cozy",
+          "on": "mine",
           "frame": "face",
           "who": [
-            "mom"
+            "narrator"
           ],
-          "face": "cute",
-          "does": "Mom tilts head, genuine smile: 'Cozy, right?'"
+          "face": "smirk",
+          "does": "Narrator deadpans. 'That's the ditch. The row is the ditch.'"
         }
       ],
-      "scene": "mom-shrinks",
-      "style": "town"
+      "style": "town",
+      "see": "The joke: the row IS the boundary.",
+      "scene": "story"
+    },
+    {
+      "line": "The mayor said, \"Your row starts where the last person's ends.\"",
+      "place": "mainstreet",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mayor",
+            "newcomer",
+            "narrator"
+          ],
+          "face": {
+            "mayor": "cool",
+            "newcomer": "oh",
+            "narrator": "smirk"
+          },
+          "does": "Mayor steps from between two houses (literally no space). Hands newcomer a clipboard. 'Sign here. Your row begins at the mayor's left shoelace.'"
+        }
+      ],
+      "style": "town",
+      "see": "The absurdity of personal space in a one-row town.",
+      "scene": "story"
+    },
+    {
+      "line": "The shopkeeper sells row by the inch.",
+      "place": "shop",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "shopkeeper",
+            "newcomer"
+          ],
+          "face": {
+            "shopkeeper": "smirk",
+            "newcomer": "shock"
+          },
+          "does": "Shop counter IS the row. Register, scale, candy jars — all centered on the red string. Shopkeeper measures string with ruler. 'Three inches for bread. Six for the good cookies.'"
+        },
+        {
+          "on": "inch",
+          "frame": "insert",
+          "who": "thing",
+          "thing": "ruler",
+          "does": "Insert: wooden ruler clamped to the string. Marks: 'MAYOR', 'NARRATOR', 'KID', 'YOU (pending)'."
+        }
+      ],
+      "style": "town",
+      "see": "Commerce on a line.",
+      "scene": "story"
+    },
+    {
+      "line": "The kid bought a bubble. It popped exactly on the string.",
+      "place": "shop",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "kid",
+            "shopkeeper"
+          ],
+          "face": {
+            "kid": "smirk",
+            "shopkeeper": "cool"
+          },
+          "does": "Kid blows bubble. It grows — perfectly centered on the red string. Shopkeeper doesn't flinch."
+        },
+        {
+          "on": "popped",
+          "frame": "face",
+          "who": [
+            "kid"
+          ],
+          "face": "oh",
+          "does": "POP. Bubble bursts. Every droplet lands ON the string. Not left. Not right. ON."
+        }
+      ],
+      "style": "town",
+      "see": "Physics obeys the row.",
+      "scene": "story"
+    },
+    {
+      "line": "The mayor's cat has nine lives. All on the row.",
+      "place": "shop",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "low",
+          "who": [
+            "kid",
+            "shopkeeper"
+          ],
+          "face": {
+            "kid": "smirk",
+            "shopkeeper": "cool"
+          },
+          "does": "Cat walks the string like a tightrope. Nine pauses. Nine perfect paw prints on the line."
+        }
+      ],
+      "style": "town",
+      "see": "Even animals comply.",
+      "scene": "story"
+    },
+    {
+      "line": "At town hall, the row decides the vote.",
+      "place": "townhall",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mayor",
+            "narrator",
+            "newcomer",
+            "shopkeeper",
+            "kid"
+          ],
+          "face": {
+            "mayor": "cool",
+            "narrator": "smirk",
+            "newcomer": "oh",
+            "shopkeeper": "neutral",
+            "kid": "smirk"
+          },
+          "does": "Town hall meeting. Everyone stands ON the string. Mayor: 'All in favor of more string? Step forward.' Everyone steps forward — same spot. 'Motion passes.'"
+        }
+      ],
+      "style": "town",
+      "see": "Democracy on a line.",
+      "scene": "story"
+    },
+    {
+      "line": "The newcomer tried to step off. The row followed.",
+      "place": "townhall",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "newcomer",
+            "mayor"
+          ],
+          "face": {
+            "newcomer": "shock",
+            "mayor": "smirk"
+          },
+          "does": "Newcomer sidesteps left. The red string SLIDES with them. Mayor doesn't move. 'Row's attached to you now. Congratulations, you're the new anchor.'"
+        }
+      ],
+      "style": "town",
+      "see": "You don't leave the row. The row leaves with you.",
+      "scene": "story"
+    },
+    {
+      "line": "Now the town has two rows. The newcomer's. And everyone else's.",
+      "place": "townhall",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mayor",
+            "narrator",
+            "newcomer",
+            "shopkeeper",
+            "kid"
+          ],
+          "face": {
+            "mayor": "cool",
+            "narrator": "smirk",
+            "newcomer": "oh",
+            "shopkeeper": "neutral",
+            "kid": "smirk"
+          },
+          "does": "Two parallel red strings now. Town split. Mayor on original. Newcomer on new one. Everyone else squeezed between."
+        }
+      ],
+      "style": "town",
+      "see": "The rule adapts. Badly.",
+      "scene": "story"
+    },
+    {
+      "line": "The kid looked at both. Said, \"Same row. Different ends.\"",
+      "place": "park",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "kid",
+            "newcomer",
+            "narrator"
+          ],
+          "face": {
+            "kid": "cool",
+            "newcomer": "oh",
+            "narrator": "smirk"
+          },
+          "does": "Park bench. Kid traces both strings with finger. They CONVERGE at the horizon. 'Circle's round. Row's a circle. You just met yourself coming back.'"
+        }
+      ],
+      "style": "town",
+      "see": "The topological truth.",
+      "scene": "story"
+    },
+    {
+      "line": "The mayor smiled. \"Welcome to the row.\" The string tied itself in a bow.",
+      "place": "park",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "mayor",
+            "newcomer",
+            "narrator",
+            "kid",
+            "shopkeeper"
+          ],
+          "face": {
+            "mayor": "happy",
+            "newcomer": "smirk",
+            "narrator": "cool",
+            "kid": "smirk",
+            "shopkeeper": "smirk"
+          },
+          "does": "Mayor extends hand. The two red strings RISE, braid themselves, tie a perfect bow around both their wrists. Everyone laughs. Even the string."
+        },
+        {
+          "on": "bow",
+          "frame": "insert",
+          "who": "thing",
+          "thing": "red string bow",
+          "does": "Insert: the bow. Tiny. Perfect. Glowing slightly."
+        }
+      ],
+      "style": "town",
+      "see": "The rule accepts you.",
+      "scene": "story"
     }
   ],
-  "narrator": "me",
+  "narrator": "narrator",
   "captions": true,
-  "keys": [
-    "SHRINKS",
-    "thimble",
-    "shoebox",
-    "hamster",
-    "Was",
-    "Switch",
-    "purse",
-    "Matchbox",
-    "mortgage",
-    "dollhouse",
-    "Cozy"
-  ],
+  "fps": 24,
   "music": "audio/bg.mp3",
-  "musicVolume": 0.12,
+  "musicVolume": 0.1,
   "sound": {
     "bed": "none",
-    "music": -14
+    "music": -16
+  },
+  "taste": {
+    "pace": {
+      "shot": 1.8,
+      "speed": 0.85
+    }
   }
 }
