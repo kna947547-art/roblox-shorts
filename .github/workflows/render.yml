@@ -39,7 +39,7 @@ jobs:
       - name: Install system dependencies for Chrome headless
         run: |
           sudo apt-get update
-          sudo apt-get install -y libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 libatspi2.0-0
+          sudo apt-get install -y libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 libatspi2.0-0 xvfb
 
       - name: Install dependencies
         run: npm ci --prefer-offline --no-audit
@@ -49,17 +49,22 @@ jobs:
         env:
           DEBUG: 'puppeteer:*'
 
+      - name: Test Chrome launch
+        run: |
+          xvfb-run -a npx puppeteer browsers install chrome@stable
+          xvfb-run -a node -e "const puppeteer = require('puppeteer'); (async () => { const b = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-gpu'] }); await b.close(); console.log('Chrome launched successfully'); })()"
+
       - name: Render video (draft)
         if: github.event.inputs.mode == 'draft'
         run: |
-          node render.mjs video --draft --res ${{ github.event.inputs.resolution }} 2>&1
+          xvfb-run -a node render.mjs video --draft --res ${{ github.event.inputs.resolution }} 2>&1
         env:
           FK_READY_TIMEOUT: 300000
 
       - name: Render video (full)
         if: github.event.inputs.mode == 'full'
         run: |
-          node render.mjs video --res ${{ github.event.inputs.resolution }} 2>&1
+          xvfb-run -a node render.mjs video --res ${{ github.event.inputs.resolution }} 2>&1
         env:
           FK_READY_TIMEOUT: 600000
 
