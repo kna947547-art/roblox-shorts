@@ -23,11 +23,222 @@
     "exterminator",
     "headphones"
   ],
+  "make": {
+    "mice pile": [
+      {
+        "shape": "ball",
+        "color": "#aaaaaa",
+        "size": 0.4
+      },
+      {
+        "shape": "ball",
+        "color": "#888888",
+        "size": 0.35
+      },
+      {
+        "shape": "ball",
+        "color": "#999999",
+        "size": 0.3
+      }
+    ]
+  },
+  "cast": [
+    {
+      "name": "me",
+      "preset": "drip teen",
+      "skin": "warm",
+      "top": {
+        "kind": "hoodie",
+        "color": "#008080"
+      },
+      "pants": {
+        "kind": "jeans",
+        "color": "#1a1a2e"
+      },
+      "hair": {
+        "style": "messy",
+        "color": "#3d2b1f"
+      },
+      "height": "average",
+      "why": "the narrator, quietest kid in town, saves brother with a true secret"
+    },
+    {
+      "name": "leo",
+      "preset": "kid",
+      "skin": "warm",
+      "top": {
+        "kind": "tshirt",
+        "color": "#ffcc66"
+      },
+      "pants": {
+        "kind": "shorts",
+        "color": "#4a4a4a"
+      },
+      "hair": {
+        "style": "messy",
+        "color": "#5d4e37"
+      },
+      "height": "short",
+      "why": "little brother who whispers to his toy dinosaur, falls in storm drain"
+    },
+    {
+      "name": "kid1",
+      "preset": "kid",
+      "skin": "neutral",
+      "top": {
+        "kind": "tshirt",
+        "color": "#88cc88"
+      },
+      "pants": {
+        "kind": "jeans",
+        "color": "#555555"
+      },
+      "hair": {
+        "style": "short",
+        "color": "#664422"
+      },
+      "height": "short",
+      "why": "example kid with small secret (cookie)"
+    },
+    {
+      "name": "kid2",
+      "preset": "kid",
+      "skin": "warm",
+      "top": {
+        "kind": "tshirt",
+        "color": "#cc8888"
+      },
+      "pants": {
+        "kind": "jeans",
+        "color": "#555555"
+      },
+      "hair": {
+        "style": "short",
+        "color": "#443322"
+      },
+      "height": "short",
+      "why": "example kid with big secret (broken window)"
+    },
+    {
+      "name": "chen",
+      "preset": "mom",
+      "skin": "cool",
+      "top": {
+        "kind": "blouse",
+        "color": "#aaccdd"
+      },
+      "pants": {
+        "kind": "slacks",
+        "color": "#334455"
+      },
+      "hair": {
+        "style": "bob",
+        "color": "#333333"
+      },
+      "height": "average",
+      "why": "Mrs. Chen, whispered Wi-Fi password, got 6 mice in router"
+    },
+    {
+      "name": "librarian",
+      "preset": "flannel dad",
+      "skin": "neutral",
+      "top": {
+        "kind": "cardigan",
+        "color": "#667788"
+      },
+      "pants": {
+        "kind": "slacks",
+        "color": "#444444"
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#555555"
+      },
+      "height": "tall",
+      "why": "wears megaphone to avoid whispering"
+    },
+    {
+      "name": "mayor",
+      "preset": "flannel dad",
+      "skin": "cool",
+      "top": {
+        "kind": "suit",
+        "color": "#222222"
+      },
+      "pants": {
+        "kind": "slacks",
+        "color": "#222222"
+      },
+      "hair": {
+        "style": "slick",
+        "color": "#443322"
+      },
+      "height": "average",
+      "why": "texts his wife instead of whispering"
+    },
+    {
+      "name": "wife",
+      "preset": "mom",
+      "skin": "warm",
+      "top": {
+        "kind": "blouse",
+        "color": "#ddaaaa"
+      },
+      "pants": {
+        "kind": "slacks",
+        "color": "#444444"
+      },
+      "hair": {
+        "style": "long",
+        "color": "#664433"
+      },
+      "height": "average",
+      "why": "mayor's wife, receives texts in bed"
+    },
+    {
+      "name": "firefighter",
+      "preset": "flannel dad",
+      "skin": "warm",
+      "top": {
+        "kind": "tshirt",
+        "color": "#ff4444"
+      },
+      "pants": {
+        "kind": "cargo",
+        "color": "#333333"
+      },
+      "hair": {
+        "style": "short",
+        "color": "#333333"
+      },
+      "height": "tall",
+      "why": "says jaws take 6 minutes, too late for Leo"
+    },
+    {
+      "name": "exterminator",
+      "preset": "flannel dad",
+      "skin": "neutral",
+      "top": {
+        "kind": "workshirt",
+        "color": "#556644"
+      },
+      "pants": {
+        "kind": "cargo",
+        "color": "#445533"
+      },
+      "hair": {
+        "style": "buzz",
+        "color": "#333333"
+      },
+      "height": "average",
+      "why": "quit after capybara infestation, now wears noise-canceling headphones"
+    }
+  ],
   "places": [
     {
       "name": "bedroom",
       "lines": "1-7",
-      "build": "building:house:kids room",
+      "build": "building:house:bedroom",
       "seed": 7731,
       "theme": "sunny"
     },
@@ -54,9 +265,24 @@
         {
           "on": 0,
           "frame": "wide",
-          "who": ["me", "leo"],
-          "face": { "me": "neutral", "leo": "oh" },
+          "who": [
+            "me",
+            "leo"
+          ],
+          "face": {
+            "me": "neutral",
+            "leo": "oh"
+          },
           "does": "Me sits on bed. Leo on floor. Me whispers to camera. A field mouse POOFS from mouth, scurries off screen."
+        },
+        {
+          "on": "whisper",
+          "frame": "medium",
+          "who": [
+            "leo",
+            "me"
+          ],
+          "does": "Leo recoils, shocked"
         }
       ],
       "scene": "mice-secrets",
@@ -69,14 +295,26 @@
         {
           "on": 0,
           "frame": "medium",
-          "who": ["kid1"],
+          "who": [
+            "kid1"
+          ],
           "face": "smirk",
           "does": "Kid whispers 'I hid a cookie.' A field mouse pops out, lands soft."
         },
         {
+          "on": "mouse",
+          "frame": "low",
+          "who": [
+            "kid1"
+          ],
+          "does": "Kid1 points, sure of it"
+        },
+        {
           "on": "capybara",
           "frame": "low",
-          "who": ["kid2"],
+          "who": [
+            "kid2"
+          ],
           "face": "shock",
           "does": "Kid whispers 'I broke the window.' A capybara THUDS down beside them. Dust puffs."
         }
@@ -91,9 +329,27 @@
         {
           "on": 0,
           "frame": "medium",
-          "who": ["chen"],
+          "who": [
+            "chen"
+          ],
           "face": "oh",
           "does": "Mrs. Chen holds router. Whispers. Six mice POOF out in rapid succession, pour over her hands like spaghetti."
+        },
+        {
+          "on": "password",
+          "frame": "low",
+          "who": [
+            "chen"
+          ],
+          "does": "Chen holds it up high"
+        },
+        {
+          "on": "mice",
+          "frame": "face",
+          "who": [
+            "chen"
+          ],
+          "does": "Chen holds it up high"
         }
       ],
       "scene": "mice-secrets",
@@ -106,15 +362,39 @@
         {
           "on": 0,
           "frame": "wide",
-          "who": ["librarian"],
+          "who": [
+            "librarian"
+          ],
           "face": "shout",
           "does": "Librarian blasts 'QUIET PLEASE' through megaphone. Pages fly."
         },
         {
+          "on": "wears",
+          "frame": "medium",
+          "who": [
+            "librarian"
+          ],
+          "does": "Librarian points, sure of it"
+        },
+        {
+          "on": "mayor",
+          "frame": "low",
+          "who": [
+            "mayor"
+          ],
+          "does": "Mayor recoils, shocked"
+        },
+        {
           "on": "wife",
           "frame": "medium",
-          "who": ["mayor", "wife"],
-          "face": { "mayor": "neutral", "wife": "bored" },
+          "who": [
+            "mayor",
+            "wife"
+          ],
+          "face": {
+            "mayor": "neutral",
+            "wife": "bored"
+          },
           "does": "Mayor in bed, phone glowing. Texts wife lying next to him. She reads it, sighs."
         }
       ],
@@ -128,9 +408,27 @@
         {
           "on": 0,
           "frame": "face",
-          "who": ["me"],
+          "who": [
+            "me"
+          ],
           "face": "smirk",
           "does": "Me zips lips shut with fingers. Mimes throwing key over shoulder. Proud smirk."
+        },
+        {
+          "on": "town",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "whispered",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
         }
       ],
       "scene": "mice-secrets",
@@ -143,14 +441,34 @@
         {
           "on": 0,
           "frame": "medium",
-          "who": ["leo"],
+          "who": [
+            "leo"
+          ],
           "face": "sad",
           "does": "Leo kneels, whispers to plastic dinosaur. Tiny mice POOF and pile around dino's feet."
         },
         {
+          "on": "dinosaur",
+          "frame": "low",
+          "who": [
+            "leo"
+          ],
+          "does": "Leo points, sure of it"
+        },
+        {
+          "on": "the",
+          "frame": "wide",
+          "who": [
+            "leo"
+          ],
+          "does": "Leo points, sure of it"
+        },
+        {
           "on": "Dad",
           "frame": "face",
-          "who": ["leo"],
+          "who": [
+            "leo"
+          ],
           "face": "sad",
           "does": "Leo whispers again. Another mouse. Camera pushes in on 'Dad.'"
         }
@@ -165,9 +483,19 @@
         {
           "on": 0,
           "frame": "medium",
-          "who": ["leo"],
+          "who": [
+            "leo"
+          ],
           "face": "neutral",
           "does": "Leo tucked in, thumbs up: 'Not scared!'"
+        },
+        {
+          "on": "bedtime",
+          "frame": "low",
+          "who": [
+            "leo"
+          ],
+          "does": "Leo argues, arms waving"
         },
         {
           "on": "12",
@@ -187,16 +515,27 @@
         {
           "on": 0,
           "frame": "wide",
-          "who": ["leo"],
+          "who": [
+            "leo"
+          ],
           "face": "shock",
           "does": "Leo's legs kicking at storm drain grate. Soccer ball gone into dark. Me runs up."
         },
         {
-          "on": "12 feet",
+          "on": "ball",
+          "frame": "medium",
+          "who": [
+            "leo"
+          ],
+          "does": "Leo points, sure of it"
+        },
+        {
+          "on": "drain",
           "frame": "low",
-          "who": ["leo"],
-          "face": "scared",
-          "does": "POV down drain: Leo's fingers at edge. Water rising. 12 feet to bottom."
+          "who": [
+            "leo"
+          ],
+          "does": "Leo points, sure of it"
         }
       ],
       "scene": "mice-secrets",
@@ -209,16 +548,28 @@
         {
           "on": 0,
           "frame": "medium",
-          "who": ["firefighter"],
+          "who": [
+            "firefighter"
+          ],
           "face": "worried",
           "does": "Firefighter checks watch. Shakes head at me. Radio static."
         },
         {
-          "on": "6 minutes",
-          "frame": "wide",
-          "who": ["leo", "me"],
-          "face": { "leo": "scared", "me": "determined" },
-          "does": "Water at Leo's knees. Me's face: idea forming."
+          "on": "jaws",
+          "frame": "medium",
+          "who": [
+            "leo",
+            "firefighter"
+          ],
+          "does": "Leo recoils, shocked"
+        },
+        {
+          "on": "doesn't",
+          "frame": "low",
+          "who": [
+            "firefighter"
+          ],
+          "does": "Firefighter argues, arms waving"
         }
       ],
       "scene": "mice-secrets",
@@ -230,10 +581,20 @@
       "shots": [
         {
           "on": 0,
-          "frame": "face",
-          "who": ["me"],
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
           "face": "determined",
           "does": "Me in kitchen doorway. Eyes wide. Lightbulb moment. Turns to camera."
+        },
+        {
+          "on": "enough",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
         }
       ],
       "scene": "mice-secrets",
@@ -246,7 +607,9 @@
         {
           "on": 0,
           "frame": "face",
-          "who": ["me"],
+          "who": [
+            "me"
+          ],
           "face": "nervous",
           "does": "Me hand over mouth. Internal struggle. Breath shaky."
         }
@@ -261,16 +624,28 @@
         {
           "on": 0,
           "frame": "medium",
-          "who": ["me"],
+          "who": [
+            "me"
+          ],
           "face": "determined",
           "does": "Me whispers. A field mouse POOFS, hangs by tail from lips. Dangles."
         },
         {
-          "on": "1 foot",
-          "frame": "wide",
-          "who": ["me", "leo"],
-          "face": { "me": "determined", "leo": "desperate" },
-          "does": "Leo stretches from drain. Fingers brush mouse tail. Misses by inches. Water rising."
+          "on": "mouse",
+          "frame": "medium",
+          "who": [
+            "leo",
+            "me"
+          ],
+          "does": "Leo recoils, shocked"
+        },
+        {
+          "on": "dangled",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
         }
       ],
       "scene": "mice-secrets",
@@ -283,16 +658,28 @@
         {
           "on": 0,
           "frame": "medium",
-          "who": ["me"],
+          "who": [
+            "me"
+          ],
           "face": "determined",
           "does": "Me whispers. Hamster POOFS, links to mouse. Chain grows."
         },
         {
-          "on": "3 feet",
-          "frame": "wide",
-          "who": ["me", "leo"],
-          "face": { "me": "worried", "leo": "desperate" },
-          "does": "Leo grabs hamster. Holds on. Water at chest. Chain slips. He slides back."
+          "on": "hamster",
+          "frame": "medium",
+          "who": [
+            "leo",
+            "me"
+          ],
+          "does": "Leo recoils, shocked"
+        },
+        {
+          "on": "still",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
         }
       ],
       "scene": "mice-secrets",
@@ -305,16 +692,36 @@
         {
           "on": 0,
           "frame": "medium",
-          "who": ["me"],
+          "who": [
+            "me"
+          ],
           "face": "determined",
           "does": "Me whispers. Guinea pig POOFS, links. Chain now 6 feet."
         },
         {
-          "on": "6 feet",
-          "frame": "wide",
-          "who": ["me", "leo"],
-          "face": { "me": "shock", "leo": "terrified" },
-          "does": "Leo grabs guinea pig. Fur slips through wet fingers. He slides down. Water at chin."
+          "on": "when",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "guinea",
+          "frame": "medium",
+          "who": [
+            "leo",
+            "me"
+          ],
+          "does": "Leo recoils, shocked"
+        },
+        {
+          "on": "feet",
+          "frame": "low",
+          "who": [
+            "leo"
+          ],
+          "does": "Leo recoils, shocked"
         }
       ],
       "scene": "mice-secrets",
@@ -327,9 +734,27 @@
         {
           "on": 0,
           "frame": "face",
-          "who": ["me"],
+          "who": [
+            "me"
+          ],
           "face": "sad",
           "does": "Me closes eyes. Tears. Camera pushes in slow. Breath."
+        },
+        {
+          "on": "one",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "never",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
         }
       ],
       "scene": "mice-secrets",
@@ -342,7 +767,9 @@
         {
           "on": 0,
           "frame": "face",
-          "who": ["me"],
+          "who": [
+            "me"
+          ],
           "face": "cry",
           "does": "Extreme close-up. Whispered. One word at a time. Raw."
         }
@@ -357,14 +784,26 @@
         {
           "on": 0,
           "frame": "low",
-          "who": ["me"],
+          "who": [
+            "me"
+          ],
           "face": "shock",
           "does": "Capybara BURSTS from mouth — sofa-sized. Then another. Another. Linking tail-to-teeth. Living rope plummeting down through floor drain."
         },
         {
+          "on": "size",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
           "on": "another",
           "frame": "wide",
-          "who": ["me"],
+          "who": [
+            "me"
+          ],
           "face": "shock",
           "does": "Rope extends. Capybaras keep coming. Kitchen filling."
         }
@@ -379,9 +818,32 @@
         {
           "on": 0,
           "frame": "wide",
-          "who": ["leo", "me"],
-          "face": { "leo": "relieved", "me": "shock" },
+          "who": [
+            "leo",
+            "me"
+          ],
+          "face": {
+            "leo": "happy",
+            "me": "shock"
+          },
           "does": "Leo emerges from drain, soaked, clinging to capybara rope. Safe. But more capybaras pour from me — piling in kitchen, living room, blocking TV."
+        },
+        {
+          "on": "dripping",
+          "frame": "medium",
+          "who": [
+            "me",
+            "leo"
+          ],
+          "does": "Me recoils, shocked"
+        },
+        {
+          "on": "capybaras",
+          "frame": "medium",
+          "who": [
+            "leo"
+          ],
+          "does": "Leo points, sure of it"
         }
       ],
       "scene": "mice-secrets",
@@ -394,16 +856,28 @@
         {
           "on": 0,
           "frame": "medium",
-          "who": ["leo"],
+          "who": [
+            "leo"
+          ],
           "face": "sad",
           "does": "Leo on kitchen floor, dripping. Whispers to me. Mice POOF. Then hamsters. Then capybaras."
         },
         {
-          "on": "second rope",
-          "frame": "wide",
-          "who": ["me", "leo"],
-          "face": { "me": "oh", "leo": "determined" },
-          "does": "Second living rope drops beside first. Two ropes now. Me stares at Leo."
+          "on": "whispers",
+          "frame": "low",
+          "who": [
+            "leo"
+          ],
+          "does": "Leo points, sure of it"
+        },
+        {
+          "on": "second",
+          "frame": "medium",
+          "who": [
+            "me",
+            "leo"
+          ],
+          "does": "Me recoils, shocked"
         }
       ],
       "scene": "mice-secrets",
@@ -416,9 +890,27 @@
         {
           "on": 0,
           "frame": "wide",
-          "who": ["exterminator"],
+          "who": [
+            "exterminator"
+          ],
           "face": "bored",
           "does": "Exterminator on lawn, noise-canceling headphones on, reading newspaper. Capybaras graze behind him like cattle. House visible, capybaras spilling out windows."
+        },
+        {
+          "on": "tuesday",
+          "frame": "low",
+          "who": [
+            "exterminator"
+          ],
+          "does": "Exterminator points, sure of it"
+        },
+        {
+          "on": "wears",
+          "frame": "medium",
+          "who": [
+            "exterminator"
+          ],
+          "does": "Exterminator points, sure of it"
         }
       ],
       "scene": "mice-secrets",
