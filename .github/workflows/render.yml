@@ -1,0 +1,70 @@
+name: Render Roblox Short
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Render mode'
+        type: choice
+        required: true
+        default: 'draft'
+        options:
+          - draft
+          - full
+      resolution:
+        description: 'Video resolution'
+        type: choice
+        required: true
+        default: '720'
+        options:
+          - '540'
+          - '720'
+          - '1080'
+
+jobs:
+  render:
+    name: Render Video
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci --prefer-offline --no-audit
+
+      - name: Run setup (installs Chrome & ffmpeg)
+        run: node setup.mjs
+
+      - name: Render video (draft)
+        if: github.event.inputs.mode == 'draft'
+        run: |
+          node render.mjs video --draft --res ${{ github.event.inputs.resolution }}
+
+      - name: Render video (full)
+        if: github.event.inputs.mode == 'full'
+        run: |
+          node render.mjs video --res ${{ github.event.inputs.resolution }}
+
+      - name: Upload video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: roblox-short-${{ github.event.inputs.mode }}-${{ github.event.inputs.resolution }}p
+          path: out/video.mp4
+          retention-days: 7
+
+      - name: Upload problems (if any)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-problems
+          path: |
+            out/problems.txt
+            out/flicker.json
+          retention-days: 7
