@@ -1,6 +1,6 @@
 {
   "kind": "comedy",
-  "title": "My Mom Shrinks Everything She Touches",
+  "title": "My Brother Turns Everything Into a Chicken",
   "format": "vertical",
   "fps": 30,
   "captions": false,
@@ -10,14 +10,11 @@
     "provider": "free"
   },
   "keys": [
-    "shrink ray",
-    "toaster",
-    "Dad",
-    "car keys",
-    "hamster",
-    "couch",
-    "groceries",
+    "chicken",
     "phone",
+    "sandwich",
+    "homework",
+    "Mom",
     "reverse"
   ],
   "cast": [
@@ -25,521 +22,109 @@
       "name": "me",
       "preset": "drip teen",
       "skin": "warm",
-      "top": {
-        "kind": "hoodie",
-        "color": "#006666"
-      },
-      "pants": {
-        "kind": "jeans",
-        "color": "#1a1a2e"
-      },
-      "hair": {
-        "style": "messy",
-        "color": "#3d2b1f"
-      },
+      "top": { "kind": "hoodie", "color": "#006666" },
+      "pants": { "kind": "jeans", "color": "#1a1a2e" },
+      "hair": { "style": "messy", "color": "#3d2b1f" },
       "height": "average",
-      "why": "the narrator, watches Mom shrink everything in panic"
+      "why": "the narrator, watches brother chicken-ify everything"
+    },
+    {
+      "name": "bro",
+      "preset": "cool kid",
+      "skin": "cool",
+      "top": { "kind": "tshirt", "color": "#ff6600" },
+      "pants": { "kind": "shorts", "color": "#333333" },
+      "hair": { "style": "spiky", "color": "#222222" },
+      "height": "average",
+      "why": "touches things, they become chickens instantly"
     },
     {
       "name": "mom",
       "preset": "mom",
       "skin": "warm",
-      "top": {
-        "kind": "blouse",
-        "color": "#cc6699"
-      },
-      "pants": {
-        "kind": "slacks",
-        "color": "#334455"
-      },
-      "hair": {
-        "style": "bob",
-        "color": "#443322"
-      },
+      "top": { "kind": "blouse", "color": "#cc6699" },
+      "pants": { "kind": "slacks", "color": "#334455" },
+      "hair": { "style": "bob", "color": "#443322" },
       "height": "average",
-      "why": "accidentally shrinks anything she touches, tries to act normal"
-    },
-    {
-      "name": "dad",
-      "preset": "flannel dad",
-      "skin": "cool",
-      "top": {
-        "kind": "tshirt",
-        "color": "#6688aa"
-      },
-      "pants": {
-        "kind": "jeans",
-        "color": "#444444"
-      },
-      "hair": {
-        "style": "short",
-        "color": "#333333"
-      },
-      "height": "tall",
-      "why": "oblivious, keeps asking for his shrunken stuff"
+      "why": "tries to keep order, fails"
     }
   ],
   "places": [
-    {
-      "name": "kitchen",
-      "lines": "1-4",
-      "build": "building:house:kitchen",
-      "seed": 9182,
-      "theme": "sunny"
-    },
-    {
-      "name": "living room",
-      "lines": "5-8",
-      "build": "building:house:living room",
-      "seed": 9183,
-      "theme": "sunny"
-    },
-    {
-      "name": "driveway",
-      "lines": "9-11",
-      "build": "city:house",
-      "seed": 9184,
-      "theme": "sunny"
-    }
+    { "name": "kitchen", "lines": "1-4", "build": "building:house:kitchen", "seed": 1101, "theme": "sunny" },
+    { "name": "living room", "lines": "5-7", "build": "building:house:living room", "seed": 1102, "theme": "sunny" },
+    { "name": "driveway", "lines": "8-9", "build": "city:house", "seed": 1103, "theme": "sunny" }
   ],
   "beats": [
     {
-      "line": "My mom shrinks everything she touches. Like, literally.",
+      "line": "My brother turns everything he touches into a chicken. Literally.",
       "place": "kitchen",
       "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me",
-            "mom"
-          ],
-          "face": {
-            "me": "neutral",
-            "mom": "oh"
-          },
-          "does": "Mom reaches for toaster. POOF — toaster shrinks to thimble size in her hand."
-        },
-        {
-          "on": "touches",
-          "frame": "medium",
-          "who": [
-            "mom",
-            "me"
-          ],
-          "face": "nervous",
-          "does": "Mom stares at tiny toaster, hides it behind her back."
-        },
-        {
-          "on": "like",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        }
+        { "on": 0, "frame": "wide", "who": ["me", "bro"], "face": { "me": "neutral", "bro": "oh" }, "does": "Bro reaches for toaster. POOF — golden chicken sits there, clucking." },
+        { "on": "touches", "frame": "medium", "who": ["bro", "me"], "face": "nervous", "does": "Bro stares at chicken, hides it behind back." },
+        { "on": "literally", "frame": "medium", "who": ["me"], "does": "Me points, sure of it" }
       ],
-      "scene": "shrink-mom",
       "style": "comedy"
     },
     {
-      "line": "Tuesday she grabbed Dad's car keys. He drove to work on a Hot Wheel.",
+      "line": "Monday he grabbed my phone. Now I text on a hen.",
       "place": "kitchen",
       "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "mom",
-            "dad"
-          ],
-          "face": {
-            "mom": "shock",
-            "dad": "neutral"
-          },
-          "does": "Mom hands Dad keys. Keys POOF to microscopic. Dad shrugs, pockets them."
-        },
-        {
-          "on": "keys",
-          "frame": "medium",
-          "who": [
-            "dad",
-            "mom"
-          ],
-          "does": "Dad recoils, shocked"
-        },
-        {
-          "on": "drove",
-          "frame": "low",
-          "who": [
-            "mom"
-          ],
-          "does": "Mom points, sure of it"
-        },
-        {
-          "on": "hot",
-          "frame": "low",
-          "who": [
-            "dad"
-          ],
-          "does": "Dad recoils, shocked"
-        }
+        { "on": 0, "frame": "medium", "who": ["bro", "me"], "face": { "bro": "shock", "me": "neutral" }, "does": "Bro taps phone. POOF — plump hen in his hand, pecking screen." },
+        { "on": "phone", "frame": "medium", "who": ["me", "bro"], "does": "Me recoils, shocked" },
+        { "on": "hen", "frame": "low", "who": ["bro"], "does": "Bro shrugs. 'Free range.' Chicken lays egg on counter." }
       ],
-      "scene": "shrink-mom",
       "style": "comedy"
     },
     {
-      "line": "She petted our hamster. Now he lives in a thimble mansion.",
+      "line": "He made a sandwich. The bread clucked. The mayo crowed.",
       "place": "kitchen",
       "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "mom"
-          ],
-          "face": "happy",
-          "does": "Mom strokes hamster. POOF — hamster shrinks to bead size, scurries into thimble."
-        },
-        {
-          "on": "now",
-          "frame": "low",
-          "who": [
-            "mom"
-          ],
-          "does": "Mom points, sure of it"
-        },
-        {
-          "on": "thimble",
-          "frame": "insert",
-          "who": "thing",
-          "thing": "hamster",
-          "does": "Tiny hamster waves from thimble doorway."
-        }
+        { "on": 0, "frame": "wide", "who": ["bro"], "face": "determined", "does": "Bro assembles sandwich. Every layer POOFs to chicken — bun, tomato, lettuce all hens." },
+        { "on": "sandwich", "frame": "face", "who": ["bro"], "does": "Bro takes bite. Chicken noises from mouth." },
+        { "on": "clucked", "frame": "medium", "who": ["me"], "face": "mad", "does": "Me facepalms. 'That was my lunch.'" }
       ],
-      "scene": "shrink-mom",
       "style": "comedy"
     },
     {
-      "line": "Last week she fluffed the couch cushions. We ate dinner on a dollhouse sofa.",
+      "line": "Yesterday he high-fived my homework. Teacher got a coop.",
       "place": "living room",
       "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me",
-            "mom",
-            "dad"
-          ],
-          "face": {
-            "me": "bored",
-            "mom": "sweat",
-            "dad": "neutral"
-          },
-          "does": "Mom karate-chops cushion. Entire couch POOF-shrinks. Family sits on tiny furniture, knees to chests."
-        },
-        {
-          "on": "fluffed",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        },
-        {
-          "on": "cushions",
-          "frame": "low",
-          "who": [
-            "dad"
-          ],
-          "face": "cool",
-          "does": "Dad picks up microscopic remote, clicks it seriously."
-        },
-        {
-          "on": "dinner",
-          "frame": "medium",
-          "who": [
-            "mom",
-            "dad"
-          ],
-          "does": "Mom recoils, shocked"
-        }
+        { "on": 0, "frame": "medium", "who": ["bro", "me"], "face": { "bro": "cool", "me": "shock" }, "does": "Bro high-fives worksheet. Paper explodes into 12 chicks scattering." },
+        { "on": "homework", "frame": "low", "who": ["me"], "does": "Me scoops chicks into backpack. 'Due tomorrow.'" },
+        { "on": "coop", "frame": "wide", "who": ["bro"], "face": "happy", "does": "Bro flexes. 'A-plus protein.'" }
       ],
-      "scene": "shrink-mom",
       "style": "comedy"
     },
     {
-      "line": "Yesterday she put away groceries. A gallon of milk fit in a shot glass.",
-      "place": "kitchen",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "mom"
-          ],
-          "face": "determined",
-          "does": "Mom shelves milk jug. POOF — jug shrinks to shot glass. She lines up 12 tiny milks."
-        },
-        {
-          "on": "groceries",
-          "frame": "face",
-          "who": [
-            "mom"
-          ],
-          "does": "Mom points, sure of it"
-        },
-        {
-          "on": "gallon",
-          "frame": "low",
-          "who": [
-            "mom"
-          ],
-          "does": "Mom points, sure of it"
-        },
-        {
-          "on": "shot",
-          "frame": "wide",
-          "who": [
-            "mom"
-          ],
-          "does": "Mom points, sure of it"
-        }
-      ],
-      "scene": "shrink-mom",
-      "style": "comedy"
-    },
-    {
-      "line": "Today she grabbed my phone to check the time. It vanished.",
+      "line": "Mom hugged him. She's a rooster now. Wakes us at 5.",
       "place": "living room",
       "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me",
-            "mom"
-          ],
-          "face": {
-            "me": "shock",
-            "mom": "neutral"
-          },
-          "does": "Me reaches for phone. Mom's hand brushes it. POOF — phone gone."
-        },
-        {
-          "on": "check",
-          "frame": "medium",
-          "who": [
-            "mom",
-            "me"
-          ],
-          "does": "Mom recoils, shocked"
-        },
-        {
-          "on": "vanished",
-          "frame": "medium",
-          "who": [
-            "me",
-            "mom"
-          ],
-          "face": {
-            "me": "mad",
-            "mom": "shy"
-          },
-          "does": "Me pats Mom's pockets. Mom whistles, looks at ceiling."
-        }
+        { "on": 0, "frame": "medium", "who": ["mom", "bro"], "face": { "mom": "happy", "bro": "oh" }, "does": "Mom hugs Bro. Golden flash — Mom becomes proud rooster, comb and all." },
+        { "on": "hugged", "frame": "low", "who": ["bro", "me"], "does": "Bro and Me stare. Rooster-Mom crows loud." },
+        { "on": "rooster", "frame": "face", "who": ["mom"], "face": "proud", "does": "Rooster-Mom strikes pose. Sun rises behind her." }
       ],
-      "scene": "shrink-mom",
       "style": "comedy"
     },
     {
-      "line": "I found it in her pocket. She'd shrunk it to a grain of rice.",
-      "place": "living room",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "insert",
-          "who": "thing",
-          "thing": "phone",
-          "does": "Tweezers pull glowing grain-of-rice phone from Mom's pocket. Screen microscopic but on."
-        },
-        {
-          "on": "she'd",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "does": "Me holds tweezers up, squints at tiny phone."
-        },
-        {
-          "on": "rice",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": "smirk",
-          "does": "Me holds tweezers triumphant. Mom facepalms."
-        }
-      ],
-      "scene": "shrink-mom",
-      "style": "comedy"
-    },
-    {
-      "line": "Dad walked in, touched her shoulder. \"Honey, you're glowing.\"",
-      "place": "living room",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "dad",
-            "mom"
-          ],
-          "face": {
-            "dad": "cool",
-            "mom": "oh"
-          },
-          "does": "Dad taps Mom's shoulder. Golden sparkles burst from contact point."
-        },
-        {
-          "on": "shoulder",
-          "frame": "low",
-          "who": [
-            "dad",
-            "mom"
-          ],
-          "does": "Dad steps back, admires his work."
-        },
-        {
-          "on": "glowing",
-          "frame": "face",
-          "who": [
-            "mom"
-          ],
-          "face": "shock",
-          "does": "Mom's hands glow brighter. She gasps."
-        }
-      ],
-      "scene": "shrink-mom",
-      "style": "comedy"
-    },
-    {
-      "line": "Turns out the shrink ray was stuck on. Dad's touch flipped it to REVERSE.",
-      "place": "living room",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me",
-            "mom",
-            "dad"
-          ],
-          "face": {
-            "me": "epic",
-            "mom": "determined",
-            "dad": "happy"
-          },
-          "does": "Dad high-fives Mom. Shockwave — toaster EXPLODES full-size, couch BOOMS back, car keys GROW in Dad's pocket."
-        },
-        {
-          "on": "stuck",
-          "frame": "medium",
-          "who": [
-            "mom",
-            "me"
-          ],
-          "does": "Mom recoils, shocked"
-        },
-        {
-          "on": "dad's",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        },
-        {
-          "on": "REVERSE",
-          "frame": "low",
-          "who": [
-            "dad"
-          ],
-          "face": "cool",
-          "does": "Dad flexes. 'Fixed it.' Hamster zips past, now Great Dane sized."
-        }
-      ],
-      "scene": "shrink-mom",
-      "style": "comedy"
-    },
-    {
-      "line": "Now everything she touches grows. Dad's car is a monster truck.",
+      "line": "Dad touched her hand. 'Reverse,' he said. Now everything's a duck.",
       "place": "driveway",
       "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "dad"
-          ],
-          "face": "happy",
-          "does": "Dad climbs ladder into massive monster truck version of sedan. Tires taller than house."
-        },
-        {
-          "on": "grows",
-          "frame": "medium",
-          "who": [
-            "dad"
-          ],
-          "does": "Dad points, sure of it"
-        },
-        {
-          "on": "monster",
-          "frame": "low",
-          "who": [
-            "me",
-            "mom"
-          ],
-          "face": {
-            "me": "bored",
-            "mom": "shy"
-          },
-          "does": "Me and Mom watch. Mom touches mailbox — it shoots up like beanstalk."
-        }
+        { "on": 0, "frame": "wide", "who": ["bro", "me", "mom"], "face": { "bro": "epic", "me": "determined", "mom": "happy" }, "does": "Dad taps Mom's wing. Shockwave — chickens POOF back to toaster, phone, sandwich. Mom human again." },
+        { "on": "Reverse", "frame": "medium", "who": ["bro", "me"], "does": "Bro high-fives Dad. 'Fixed it.' Dad grins." },
+        { "on": "duck", "frame": "low", "who": ["bro"], "face": "cool", "does": "Bro touches car. QUACK — entire sedan becomes giant rubber duck. Me facepalms." }
       ],
-      "scene": "shrink-mom",
       "style": "comedy"
     },
     {
-      "line": "Please stop hugging the furniture, Mom.",
+      "line": "Please stop petting the furniture, Bro.",
       "place": "driveway",
       "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "mom"
-          ],
-          "face": "happy",
-          "does": "Mom hugs lamppost. It thickens into redwood. Me facepalms. Fade out."
-        },
-        {
-          "on": "furniture",
-          "frame": "low",
-          "who": [
-            "mom"
-          ],
-          "does": "Mom laughs"
-        }
+        { "on": 0, "frame": "medium", "who": ["bro"], "face": "happy", "does": "Bro strokes mailbox. It quacks, grows webbed feet, waddles off." },
+        { "on": "furniture", "frame": "low", "who": ["me"], "face": "bored", "does": "Me watches mailbox waddle away. Fade out." }
       ],
-      "scene": "shrink-mom",
       "style": "comedy"
     }
   ],
   "narrator": "me",
-  "sound": {
-    "bed": "none",
-    "music": -14
-  }
+  "sound": { "bed": "none", "music": -14 }
 }
