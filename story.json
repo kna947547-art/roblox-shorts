@@ -30,7 +30,7 @@
     },
     {
       "name": "bro",
-      "preset": "cool kid",
+      "preset": "skater",
       "skin": "cool",
       "top": { "kind": "tshirt", "color": "#ff6600" },
       "pants": { "kind": "shorts", "color": "#333333" },
