@@ -1,47 +1,25 @@
 {
-  "kind": "town",
-  "title": "In This Town, Secrets Turn Into MICE",
+  "kind": "comedy",
+  "title": "My Mom Shrinks Everything She Touches",
   "format": "vertical",
   "fps": 30,
   "captions": false,
   "music": "audio/bg.mp3",
   "musicVolume": 0.12,
   "voice": {
-    "provider": "fish",
-    "id": "e0fbbf9e5123434fb77c7a7eeaacb312"
+    "provider": "free"
   },
   "keys": [
-    "MICE",
-    "field mouse",
-    "capybara",
-    "storm drain",
-    "12 feet",
-    "6 minutes",
-    "living rope",
-    "scared",
+    "shrink ray",
+    "toaster",
     "Dad",
-    "exterminator",
-    "headphones"
+    "car keys",
+    "hamster",
+    "couch",
+    "groceries",
+    "phone",
+    "reverse"
   ],
-  "make": {
-    "mice pile": [
-      {
-        "shape": "ball",
-        "color": "#aaaaaa",
-        "size": 0.4
-      },
-      {
-        "shape": "ball",
-        "color": "#888888",
-        "size": 0.35
-      },
-      {
-        "shape": "ball",
-        "color": "#999999",
-        "size": 0.3
-      }
-    ]
-  },
   "cast": [
     {
       "name": "me",
@@ -49,7 +27,7 @@
       "skin": "warm",
       "top": {
         "kind": "hoodie",
-        "color": "#008080"
+        "color": "#006666"
       },
       "pants": {
         "kind": "jeans",
@@ -60,72 +38,15 @@
         "color": "#3d2b1f"
       },
       "height": "average",
-      "why": "the narrator, quietest kid in town, saves brother with a true secret"
+      "why": "the narrator, watches Mom shrink everything in panic"
     },
     {
-      "name": "leo",
-      "preset": "kid",
-      "skin": "warm",
-      "top": {
-        "kind": "tshirt",
-        "color": "#ffcc66"
-      },
-      "pants": {
-        "kind": "shorts",
-        "color": "#4a4a4a"
-      },
-      "hair": {
-        "style": "messy",
-        "color": "#5d4e37"
-      },
-      "height": "short",
-      "why": "little brother who whispers to his toy dinosaur, falls in storm drain"
-    },
-    {
-      "name": "kid1",
-      "preset": "kid",
-      "skin": "neutral",
-      "top": {
-        "kind": "tshirt",
-        "color": "#88cc88"
-      },
-      "pants": {
-        "kind": "jeans",
-        "color": "#555555"
-      },
-      "hair": {
-        "style": "short",
-        "color": "#664422"
-      },
-      "height": "short",
-      "why": "example kid with small secret (cookie)"
-    },
-    {
-      "name": "kid2",
-      "preset": "kid",
-      "skin": "warm",
-      "top": {
-        "kind": "tshirt",
-        "color": "#cc8888"
-      },
-      "pants": {
-        "kind": "jeans",
-        "color": "#555555"
-      },
-      "hair": {
-        "style": "short",
-        "color": "#443322"
-      },
-      "height": "short",
-      "why": "example kid with big secret (broken window)"
-    },
-    {
-      "name": "chen",
+      "name": "mom",
       "preset": "mom",
-      "skin": "cool",
+      "skin": "warm",
       "top": {
         "kind": "blouse",
-        "color": "#aaccdd"
+        "color": "#cc6699"
       },
       "pants": {
         "kind": "slacks",
@@ -133,788 +54,487 @@
       },
       "hair": {
         "style": "bob",
-        "color": "#333333"
-      },
-      "height": "average",
-      "why": "Mrs. Chen, whispered Wi-Fi password, got 6 mice in router"
-    },
-    {
-      "name": "librarian",
-      "preset": "flannel dad",
-      "skin": "neutral",
-      "top": {
-        "kind": "cardigan",
-        "color": "#667788"
-      },
-      "pants": {
-        "kind": "slacks",
-        "color": "#444444"
-      },
-      "hair": {
-        "style": "bun",
-        "color": "#555555"
-      },
-      "height": "tall",
-      "why": "wears megaphone to avoid whispering"
-    },
-    {
-      "name": "mayor",
-      "preset": "flannel dad",
-      "skin": "cool",
-      "top": {
-        "kind": "suit",
-        "color": "#222222"
-      },
-      "pants": {
-        "kind": "slacks",
-        "color": "#222222"
-      },
-      "hair": {
-        "style": "slick",
         "color": "#443322"
       },
       "height": "average",
-      "why": "texts his wife instead of whispering"
+      "why": "accidentally shrinks anything she touches, tries to act normal"
     },
     {
-      "name": "wife",
-      "preset": "mom",
-      "skin": "warm",
-      "top": {
-        "kind": "blouse",
-        "color": "#ddaaaa"
-      },
-      "pants": {
-        "kind": "slacks",
-        "color": "#444444"
-      },
-      "hair": {
-        "style": "long",
-        "color": "#664433"
-      },
-      "height": "average",
-      "why": "mayor's wife, receives texts in bed"
-    },
-    {
-      "name": "firefighter",
+      "name": "dad",
       "preset": "flannel dad",
-      "skin": "warm",
+      "skin": "cool",
       "top": {
         "kind": "tshirt",
-        "color": "#ff4444"
+        "color": "#6688aa"
       },
       "pants": {
-        "kind": "cargo",
-        "color": "#333333"
+        "kind": "jeans",
+        "color": "#444444"
       },
       "hair": {
         "style": "short",
         "color": "#333333"
       },
       "height": "tall",
-      "why": "says jaws take 6 minutes, too late for Leo"
-    },
-    {
-      "name": "exterminator",
-      "preset": "flannel dad",
-      "skin": "neutral",
-      "top": {
-        "kind": "workshirt",
-        "color": "#556644"
-      },
-      "pants": {
-        "kind": "cargo",
-        "color": "#445533"
-      },
-      "hair": {
-        "style": "buzz",
-        "color": "#333333"
-      },
-      "height": "average",
-      "why": "quit after capybara infestation, now wears noise-canceling headphones"
+      "why": "oblivious, keeps asking for his shrunken stuff"
     }
   ],
   "places": [
     {
-      "name": "bedroom",
-      "lines": "1-7",
-      "build": "building:house:bedroom",
-      "seed": 7731,
-      "theme": "sunny"
-    },
-    {
-      "name": "street",
-      "lines": "8-10",
-      "build": "city:street",
-      "seed": 7732,
-      "theme": "sunny"
-    },
-    {
       "name": "kitchen",
-      "lines": "11-20",
+      "lines": "1-4",
       "build": "building:house:kitchen",
-      "seed": 7733,
+      "seed": 9182,
+      "theme": "sunny"
+    },
+    {
+      "name": "living room",
+      "lines": "5-8",
+      "build": "building:house:living room",
+      "seed": 9183,
+      "theme": "sunny"
+    },
+    {
+      "name": "driveway",
+      "lines": "9-11",
+      "build": "city:house",
+      "seed": 9184,
       "theme": "sunny"
     }
   ],
   "beats": [
     {
-      "line": "In this town, every secret you whisper turns into a MOUSE.",
-      "place": "bedroom",
+      "line": "My mom shrinks everything she touches. Like, literally.",
+      "place": "kitchen",
       "shots": [
         {
           "on": 0,
           "frame": "wide",
           "who": [
             "me",
-            "leo"
+            "mom"
           ],
           "face": {
             "me": "neutral",
-            "leo": "oh"
+            "mom": "oh"
           },
-          "does": "Me sits on bed. Leo on floor. Me whispers to camera. A field mouse POOFS from mouth, scurries off screen."
+          "does": "Mom reaches for toaster. POOF — toaster shrinks to thimble size in her hand."
         },
         {
-          "on": "whisper",
+          "on": "touches",
           "frame": "medium",
           "who": [
-            "leo",
-            "me"
-          ],
-          "does": "Leo recoils, shocked"
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "A small secret makes a field mouse. A real one makes a capybara.",
-      "place": "bedroom",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "kid1"
-          ],
-          "face": "smirk",
-          "does": "Kid whispers 'I hid a cookie.' A field mouse pops out, lands soft."
-        },
-        {
-          "on": "mouse",
-          "frame": "low",
-          "who": [
-            "kid1"
-          ],
-          "does": "Kid1 points, sure of it"
-        },
-        {
-          "on": "capybara",
-          "frame": "low",
-          "who": [
-            "kid2"
-          ],
-          "face": "shock",
-          "does": "Kid whispers 'I broke the window.' A capybara THUDS down beside them. Dust puffs."
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "Last week, Mrs. Chen whispered her Wi-Fi password. Six mice nested in her router.",
-      "place": "bedroom",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "chen"
-          ],
-          "face": "oh",
-          "does": "Mrs. Chen holds router. Whispers. Six mice POOF out in rapid succession, pour over her hands like spaghetti."
-        },
-        {
-          "on": "password",
-          "frame": "low",
-          "who": [
-            "chen"
-          ],
-          "does": "Chen holds it up high"
-        },
-        {
-          "on": "mice",
-          "frame": "face",
-          "who": [
-            "chen"
-          ],
-          "does": "Chen holds it up high"
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "So nobody whispers. The librarian wears a megaphone. The mayor texts his own wife.",
-      "place": "bedroom",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "librarian"
-          ],
-          "face": "shout",
-          "does": "Librarian blasts 'QUIET PLEASE' through megaphone. Pages fly."
-        },
-        {
-          "on": "wears",
-          "frame": "medium",
-          "who": [
-            "librarian"
-          ],
-          "does": "Librarian points, sure of it"
-        },
-        {
-          "on": "mayor",
-          "frame": "low",
-          "who": [
-            "mayor"
-          ],
-          "does": "Mayor recoils, shocked"
-        },
-        {
-          "on": "wife",
-          "frame": "medium",
-          "who": [
-            "mayor",
-            "wife"
-          ],
-          "face": {
-            "mayor": "neutral",
-            "wife": "bored"
-          },
-          "does": "Mayor in bed, phone glowing. Texts wife lying next to him. She reads it, sighs."
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "And me? I'm the quietest kid in town. I have not whispered in 2 years.",
-      "place": "bedroom",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "face",
-          "who": [
-            "me"
-          ],
-          "face": "smirk",
-          "does": "Me zips lips shut with fingers. Mimes throwing key over shoulder. Proud smirk."
-        },
-        {
-          "on": "town",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        },
-        {
-          "on": "whispered",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "My little brother Leo tells secrets to his toy dinosaur. \"I'm scared of the dark.\" \"I miss Dad.\"",
-      "place": "bedroom",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "leo"
-          ],
-          "face": "sad",
-          "does": "Leo kneels, whispers to plastic dinosaur. Tiny mice POOF and pile around dino's feet."
-        },
-        {
-          "on": "dinosaur",
-          "frame": "low",
-          "who": [
-            "leo"
-          ],
-          "does": "Leo points, sure of it"
-        },
-        {
-          "on": "the",
-          "frame": "wide",
-          "who": [
-            "leo"
-          ],
-          "does": "Leo points, sure of it"
-        },
-        {
-          "on": "Dad",
-          "frame": "face",
-          "who": [
-            "leo"
-          ],
-          "face": "sad",
-          "does": "Leo whispers again. Another mouse. Camera pushes in on 'Dad.'"
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "He says \"I'm not scared\" at bedtime. But his pillow has 12 mice under it.",
-      "place": "bedroom",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "leo"
-          ],
-          "face": "neutral",
-          "does": "Leo tucked in, thumbs up: 'Not scared!'"
-        },
-        {
-          "on": "bedtime",
-          "frame": "low",
-          "who": [
-            "leo"
-          ],
-          "does": "Leo argues, arms waving"
-        },
-        {
-          "on": "12",
-          "frame": "insert",
-          "who": "thing",
-          "thing": "mice pile",
-          "does": "Pillow lifted. 12 mice curled like stuffing. Leo asleep, thumb in mouth."
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "Then, Tuesday, Leo chased a soccer ball into a storm drain. 12 feet down.",
-      "place": "street",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "leo"
-          ],
-          "face": "shock",
-          "does": "Leo's legs kicking at storm drain grate. Soccer ball gone into dark. Me runs up."
-        },
-        {
-          "on": "ball",
-          "frame": "medium",
-          "who": [
-            "leo"
-          ],
-          "does": "Leo points, sure of it"
-        },
-        {
-          "on": "drain",
-          "frame": "low",
-          "who": [
-            "leo"
-          ],
-          "does": "Leo points, sure of it"
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "Fire department said 6 minutes for the jaws. Leo doesn't have 6 minutes.",
-      "place": "street",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "firefighter"
-          ],
-          "face": "worried",
-          "does": "Firefighter checks watch. Shakes head at me. Radio static."
-        },
-        {
-          "on": "jaws",
-          "frame": "medium",
-          "who": [
-            "leo",
-            "firefighter"
-          ],
-          "does": "Leo recoils, shocked"
-        },
-        {
-          "on": "doesn't",
-          "frame": "low",
-          "who": [
-            "firefighter"
-          ],
-          "does": "Firefighter argues, arms waving"
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "Then I got an idea. A big enough secret could make a living rope.",
-      "place": "kitchen",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me"
-          ],
-          "face": "determined",
-          "does": "Me in kitchen doorway. Eyes wide. Lightbulb moment. Turns to camera."
-        },
-        {
-          "on": "enough",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "But I'd have to whisper.",
-      "place": "kitchen",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "face",
-          "who": [
+            "mom",
             "me"
           ],
           "face": "nervous",
-          "does": "Me hand over mouth. Internal struggle. Breath shaky."
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "\"I ate the last cookie.\" A field mouse. It dangled 1 foot.",
-      "place": "kitchen",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": "determined",
-          "does": "Me whispers. A field mouse POOFS, hangs by tail from lips. Dangles."
+          "does": "Mom stares at tiny toaster, hides it behind her back."
         },
         {
-          "on": "mouse",
-          "frame": "medium",
-          "who": [
-            "leo",
-            "me"
-          ],
-          "does": "Leo recoils, shocked"
-        },
-        {
-          "on": "dangled",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "\"I drew on Mom's car.\" A hamster. 3 feet. Still short.",
-      "place": "kitchen",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": "determined",
-          "does": "Me whispers. Hamster POOFS, links to mouse. Chain grows."
-        },
-        {
-          "on": "hamster",
-          "frame": "medium",
-          "who": [
-            "leo",
-            "me"
-          ],
-          "does": "Leo recoils, shocked"
-        },
-        {
-          "on": "still",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "\"I pretend to sleep when Dad calls.\" A guinea pig. 6 feet. Slips back.",
-      "place": "kitchen",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": "determined",
-          "does": "Me whispers. Guinea pig POOFS, links. Chain now 6 feet."
-        },
-        {
-          "on": "when",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        },
-        {
-          "on": "guinea",
-          "frame": "medium",
-          "who": [
-            "leo",
-            "me"
-          ],
-          "does": "Leo recoils, shocked"
-        },
-        {
-          "on": "feet",
-          "frame": "low",
-          "who": [
-            "leo"
-          ],
-          "does": "Leo recoils, shocked"
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "I was out of secrets. Except one. The thing I never tell anyone.",
-      "place": "kitchen",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "face",
-          "who": [
-            "me"
-          ],
-          "face": "sad",
-          "does": "Me closes eyes. Tears. Camera pushes in slow. Breath."
-        },
-        {
-          "on": "one",
+          "on": "like",
           "frame": "medium",
           "who": [
             "me"
           ],
           "does": "Me points, sure of it"
-        },
-        {
-          "on": "never",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
         }
       ],
-      "scene": "mice-secrets",
-      "style": "town"
+      "scene": "shrink-mom",
+      "style": "comedy"
     },
     {
-      "line": "\"I'm scared Dad won't come back.\"",
+      "line": "Tuesday she grabbed Dad's car keys. He drove to work on a Hot Wheel.",
       "place": "kitchen",
       "shots": [
         {
           "on": 0,
-          "frame": "face",
-          "who": [
-            "me"
-          ],
-          "face": "cry",
-          "does": "Extreme close-up. Whispered. One word at a time. Raw."
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "Poof. A capybara the size of a sofa. Then another. And another.",
-      "place": "kitchen",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "face": "shock",
-          "does": "Capybara BURSTS from mouth — sofa-sized. Then another. Another. Linking tail-to-teeth. Living rope plummeting down through floor drain."
-        },
-        {
-          "on": "size",
           "frame": "medium",
           "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        },
-        {
-          "on": "another",
-          "frame": "wide",
-          "who": [
-            "me"
-          ],
-          "face": "shock",
-          "does": "Rope extends. Capybaras keep coming. Kitchen filling."
-        }
-      ],
-      "scene": "mice-secrets",
-      "style": "town"
-    },
-    {
-      "line": "Leo grabs the rope. Pulled up dripping. The capybaras don't stop coming.",
-      "place": "kitchen",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "leo",
-            "me"
+            "mom",
+            "dad"
           ],
           "face": {
-            "leo": "happy",
-            "me": "shock"
+            "mom": "shock",
+            "dad": "neutral"
           },
-          "does": "Leo emerges from drain, soaked, clinging to capybara rope. Safe. But more capybaras pour from me — piling in kitchen, living room, blocking TV."
+          "does": "Mom hands Dad keys. Keys POOF to microscopic. Dad shrugs, pockets them."
         },
         {
-          "on": "dripping",
+          "on": "keys",
           "frame": "medium",
           "who": [
-            "me",
-            "leo"
+            "dad",
+            "mom"
           ],
-          "does": "Me recoils, shocked"
+          "does": "Dad recoils, shocked"
         },
         {
-          "on": "capybaras",
-          "frame": "medium",
+          "on": "drove",
+          "frame": "low",
           "who": [
-            "leo"
+            "mom"
           ],
-          "does": "Leo points, sure of it"
+          "does": "Mom points, sure of it"
+        },
+        {
+          "on": "hot",
+          "frame": "low",
+          "who": [
+            "dad"
+          ],
+          "does": "Dad recoils, shocked"
         }
       ],
-      "scene": "mice-secrets",
-      "style": "town"
+      "scene": "shrink-mom",
+      "style": "comedy"
     },
     {
-      "line": "\"I'm scared too,\" Leo whispers. A second rope drops beside the first.",
+      "line": "She petted our hamster. Now he lives in a thimble mansion.",
       "place": "kitchen",
       "shots": [
         {
           "on": 0,
           "frame": "medium",
           "who": [
-            "leo"
+            "mom"
           ],
-          "face": "sad",
-          "does": "Leo on kitchen floor, dripping. Whispers to me. Mice POOF. Then hamsters. Then capybaras."
+          "face": "happy",
+          "does": "Mom strokes hamster. POOF — hamster shrinks to bead size, scurries into thimble."
         },
         {
-          "on": "whispers",
+          "on": "now",
           "frame": "low",
           "who": [
-            "leo"
+            "mom"
           ],
-          "does": "Leo points, sure of it"
+          "does": "Mom points, sure of it"
         },
         {
-          "on": "second",
-          "frame": "medium",
-          "who": [
-            "me",
-            "leo"
-          ],
-          "does": "Me recoils, shocked"
+          "on": "thimble",
+          "frame": "insert",
+          "who": "thing",
+          "thing": "hamster",
+          "does": "Tiny hamster waves from thimble doorway."
         }
       ],
-      "scene": "mice-secrets",
-      "style": "town"
+      "scene": "shrink-mom",
+      "style": "comedy"
     },
     {
-      "line": "The exterminator quit Tuesday. He wears noise-canceling headphones now.",
-      "place": "street",
+      "line": "Last week she fluffed the couch cushions. We ate dinner on a dollhouse sofa.",
+      "place": "living room",
       "shots": [
         {
           "on": 0,
           "frame": "wide",
           "who": [
-            "exterminator"
+            "me",
+            "mom",
+            "dad"
           ],
-          "face": "bored",
-          "does": "Exterminator on lawn, noise-canceling headphones on, reading newspaper. Capybaras graze behind him like cattle. House visible, capybaras spilling out windows."
+          "face": {
+            "me": "bored",
+            "mom": "sweat",
+            "dad": "neutral"
+          },
+          "does": "Mom karate-chops cushion. Entire couch POOF-shrinks. Family sits on tiny furniture, knees to chests."
         },
         {
-          "on": "tuesday",
-          "frame": "low",
-          "who": [
-            "exterminator"
-          ],
-          "does": "Exterminator points, sure of it"
-        },
-        {
-          "on": "wears",
+          "on": "fluffed",
           "frame": "medium",
           "who": [
-            "exterminator"
+            "me"
           ],
-          "does": "Exterminator points, sure of it"
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "cushions",
+          "frame": "low",
+          "who": [
+            "dad"
+          ],
+          "face": "cool",
+          "does": "Dad picks up microscopic remote, clicks it seriously."
+        },
+        {
+          "on": "dinner",
+          "frame": "medium",
+          "who": [
+            "mom",
+            "dad"
+          ],
+          "does": "Mom recoils, shocked"
         }
       ],
-      "scene": "mice-secrets",
-      "style": "town"
+      "scene": "shrink-mom",
+      "style": "comedy"
+    },
+    {
+      "line": "Yesterday she put away groceries. A gallon of milk fit in a shot glass.",
+      "place": "kitchen",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mom"
+          ],
+          "face": "determined",
+          "does": "Mom shelves milk jug. POOF — jug shrinks to shot glass. She lines up 12 tiny milks."
+        },
+        {
+          "on": "groceries",
+          "frame": "face",
+          "who": [
+            "mom"
+          ],
+          "does": "Mom points, sure of it"
+        },
+        {
+          "on": "gallon",
+          "frame": "low",
+          "who": [
+            "mom"
+          ],
+          "does": "Mom points, sure of it"
+        },
+        {
+          "on": "shot",
+          "frame": "wide",
+          "who": [
+            "mom"
+          ],
+          "does": "Mom points, sure of it"
+        }
+      ],
+      "scene": "shrink-mom",
+      "style": "comedy"
+    },
+    {
+      "line": "Today she grabbed my phone to check the time. It vanished.",
+      "place": "living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "face": {
+            "me": "shock",
+            "mom": "neutral"
+          },
+          "does": "Me reaches for phone. Mom's hand brushes it. POOF — phone gone."
+        },
+        {
+          "on": "check",
+          "frame": "medium",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "does": "Mom recoils, shocked"
+        },
+        {
+          "on": "vanished",
+          "frame": "medium",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "face": {
+            "me": "mad",
+            "mom": "shy"
+          },
+          "does": "Me pats Mom's pockets. Mom whistles, looks at ceiling."
+        }
+      ],
+      "scene": "shrink-mom",
+      "style": "comedy"
+    },
+    {
+      "line": "I found it in her pocket. She'd shrunk it to a grain of rice.",
+      "place": "living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "insert",
+          "who": "thing",
+          "thing": "phone",
+          "does": "Tweezers pull glowing grain-of-rice phone from Mom's pocket. Screen microscopic but on."
+        },
+        {
+          "on": "she'd",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me holds tweezers up, squints at tiny phone."
+        },
+        {
+          "on": "rice",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "smirk",
+          "does": "Me holds tweezers triumphant. Mom facepalms."
+        }
+      ],
+      "scene": "shrink-mom",
+      "style": "comedy"
+    },
+    {
+      "line": "Dad walked in, touched her shoulder. \"Honey, you're glowing.\"",
+      "place": "living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "dad",
+            "mom"
+          ],
+          "face": {
+            "dad": "cool",
+            "mom": "oh"
+          },
+          "does": "Dad taps Mom's shoulder. Golden sparkles burst from contact point."
+        },
+        {
+          "on": "shoulder",
+          "frame": "low",
+          "who": [
+            "dad",
+            "mom"
+          ],
+          "does": "Dad steps back, admires his work."
+        },
+        {
+          "on": "glowing",
+          "frame": "face",
+          "who": [
+            "mom"
+          ],
+          "face": "shock",
+          "does": "Mom's hands glow brighter. She gasps."
+        }
+      ],
+      "scene": "shrink-mom",
+      "style": "comedy"
+    },
+    {
+      "line": "Turns out the shrink ray was stuck on. Dad's touch flipped it to REVERSE.",
+      "place": "living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mom",
+            "dad"
+          ],
+          "face": {
+            "me": "epic",
+            "mom": "determined",
+            "dad": "happy"
+          },
+          "does": "Dad high-fives Mom. Shockwave — toaster EXPLODES full-size, couch BOOMS back, car keys GROW in Dad's pocket."
+        },
+        {
+          "on": "stuck",
+          "frame": "medium",
+          "who": [
+            "mom",
+            "me"
+          ],
+          "does": "Mom recoils, shocked"
+        },
+        {
+          "on": "dad's",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "REVERSE",
+          "frame": "low",
+          "who": [
+            "dad"
+          ],
+          "face": "cool",
+          "does": "Dad flexes. 'Fixed it.' Hamster zips past, now Great Dane sized."
+        }
+      ],
+      "scene": "shrink-mom",
+      "style": "comedy"
+    },
+    {
+      "line": "Now everything she touches grows. Dad's car is a monster truck.",
+      "place": "driveway",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "dad"
+          ],
+          "face": "happy",
+          "does": "Dad climbs ladder into massive monster truck version of sedan. Tires taller than house."
+        },
+        {
+          "on": "grows",
+          "frame": "medium",
+          "who": [
+            "dad"
+          ],
+          "does": "Dad points, sure of it"
+        },
+        {
+          "on": "monster",
+          "frame": "low",
+          "who": [
+            "me",
+            "mom"
+          ],
+          "face": {
+            "me": "bored",
+            "mom": "shy"
+          },
+          "does": "Me and Mom watch. Mom touches mailbox — it shoots up like beanstalk."
+        }
+      ],
+      "scene": "shrink-mom",
+      "style": "comedy"
+    },
+    {
+      "line": "Please stop hugging the furniture, Mom.",
+      "place": "driveway",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "mom"
+          ],
+          "face": "happy",
+          "does": "Mom hugs lamppost. It thickens into redwood. Me facepalms. Fade out."
+        },
+        {
+          "on": "furniture",
+          "frame": "low",
+          "who": [
+            "mom"
+          ],
+          "does": "Mom laughs"
+        }
+      ],
+      "scene": "shrink-mom",
+      "style": "comedy"
     }
   ],
   "narrator": "me",
