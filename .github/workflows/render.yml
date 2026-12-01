@@ -68,6 +68,10 @@ jobs:
         run: |
           node -e "const {ffmpegPath} = await import('./lib/ffmpeg.mjs'); console.log('ffmpeg:', await ffmpegPath())"
 
+      - name: Plan scene (generate scenes/ from story.json)
+        run: |
+          xvfb-run -a node plan-scene.mjs story --force
+
       - name: Render video (draft)
         if: github.event.inputs.mode == 'draft'
         run: |
